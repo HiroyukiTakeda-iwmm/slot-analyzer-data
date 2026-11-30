@@ -1,0 +1,470 @@
+{
+  "name": "L聖闘士星矢 黄金十二宮",
+  "type": "AT",
+  "roles": [
+    {
+      "name": "CZ合算確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00466418,
+        "2": 0.00467071,
+        "3": 0.00472367,
+        "4": 0.00493827,
+        "5": 0.00507099,
+        "6": 0.00499251
+      }
+    },
+    {
+      "name": "AT初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00274574,
+        "2": 0.0028082,
+        "3": 0.00289352,
+        "4": 0.0031027,
+        "5": 0.00318776,
+        "6": 0.00322061
+      }
+    },
+    {
+      "name": "リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 3,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.0884956,
+        "2": 0.0884956,
+        "3": 0.0884956,
+        "4": 0.0884956,
+        "5": 0.0884956,
+        "6": 0.0884956
+      }
+    },
+    {
+      "name": "15枚ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 4,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.00762777,
+        "2": 0.00762777,
+        "3": 0.00762777,
+        "4": 0.00762777,
+        "5": 0.00762777,
+        "6": 0.00762777
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.01001,
+        "2": 0.01001,
+        "3": 0.01001,
+        "4": 0.01001,
+        "5": 0.01001,
+        "6": 0.01001
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.01001,
+        "2": 0.01001,
+        "3": 0.01001,
+        "4": 0.01001,
+        "5": 0.01001,
+        "6": 0.01001
+      }
+    },
+    {
+      "name": "チャンス目（合算）",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00375375,
+        "2": 0.00375375,
+        "3": 0.00375375,
+        "4": 0.00375375,
+        "5": 0.00375375,
+        "6": 0.00375375
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0025025,
+        "2": 0.0025025,
+        "3": 0.0025025,
+        "4": 0.0025025,
+        "5": 0.0025025,
+        "6": 0.0025025
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "カード演出の星座 ハリセンボン座",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "カード演出の星座 サメ座",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "カード演出の星座 エビ座",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "カード演出の星座 アンコウ座",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "エクストララウンド中 対戦相手 ジェミニ",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_006",
+      "name": "エンディング中のランプ 緑",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "エンディング中のランプ 赤",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "エンディング中のランプ 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "AT終了画面 キャラなし",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "AT終了画面 紫龍・氷河・瞬（3キャラ）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "AT終了画面 紫龍・氷河・瞬・星矢（4キャラ）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "AT終了画面 左向きの青銅4人",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_005",
+      "name": "AT終了画面 紫龍・氷河・瞬・星矢・一輝（5キャラ）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_006",
+      "name": "AT終了画面 魔鈴＆シャイナ",
+      "type": "at_end",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_007",
+      "name": "AT終了画面 沙織",
+      "type": "at_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_008",
+      "name": "クジラッキートロフィー 銅",
+      "type": "other",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_009",
+      "name": "クジラッキートロフィー 銀",
+      "type": "other",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_010",
+      "name": "クジラッキートロフィー 金",
+      "type": "other",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_011",
+      "name": "クジラッキートロフィー クマノミ柄",
+      "type": "other",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_012",
+      "name": "クジラッキートロフィー 虹",
+      "type": "other",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "規定周期到達時のAT直撃抽選（一輝の加護以外）",
+      "probabilities": {
+        "1": 0.008,
+        "2": 0.016,
+        "3": 0.023,
+        "4": 0.039,
+        "5": 0.039,
+        "6": 0.063
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "守護星座の加護振り分け 加護なし（通常）",
+      "probabilities": {
+        "1": 0.609,
+        "2": 0.578,
+        "3": 0.543,
+        "4": 0.492,
+        "5": 0.492,
+        "6": 0.492
+      },
+      "displayOrder": 2
+    },
+    {
+      "id": "tsr_003",
+      "name": "守護星座の加護振り分け 星矢",
+      "probabilities": {
+        "1": 0.059,
+        "2": 0.063,
+        "3": 0.078,
+        "4": 0.078,
+        "5": 0.078,
+        "6": 0.078
+      },
+      "displayOrder": 3
+    },
+    {
+      "id": "tsr_004",
+      "name": "守護星座の加護振り分け 氷河",
+      "probabilities": {
+        "1": 0.148,
+        "2": 0.148,
+        "3": 0.148,
+        "4": 0.148,
+        "5": 0.148,
+        "6": 0.148
+      },
+      "displayOrder": 4
+    },
+    {
+      "id": "tsr_005",
+      "name": "守護星座の加護振り分け 瞬",
+      "probabilities": {
+        "1": 0.117,
+        "2": 0.117,
+        "3": 0.117,
+        "4": 0.117,
+        "5": 0.117,
+        "6": 0.117
+      },
+      "displayOrder": 5
+    },
+    {
+      "id": "tsr_006",
+      "name": "守護星座の加護振り分け 紫龍",
+      "probabilities": {
+        "1": 0.035,
+        "2": 0.051,
+        "3": 0.063,
+        "4": 0.102,
+        "5": 0.102,
+        "6": 0.102
+      },
+      "displayOrder": 6
+    },
+    {
+      "id": "tsr_007",
+      "name": "守護星座の加護振り分け 一輝",
+      "probabilities": {
+        "1": 0.031,
+        "2": 0.043,
+        "3": 0.051,
+        "4": 0.063,
+        "5": 0.063,
+        "6": 0.063
+      },
+      "displayOrder": 7
+    },
+    {
+      "id": "tsr_008",
+      "name": "Vゲットチャレンジエクストラ移行率（規定周期到達・成功時）",
+      "probabilities": {
+        "1": 0.027,
+        "2": 0.027,
+        "3": 0.035,
+        "4": 0.035,
+        "5": 0.035,
+        "6": 0.039
+      },
+      "displayOrder": 8
+    },
+    {
+      "id": "tsr_009",
+      "name": "黄金降臨成功時 報酬ポイント振り分け 5pt",
+      "probabilities": {
+        "1": 0.805,
+        "2": 0.801,
+        "3": 0.801,
+        "4": 0.789,
+        "5": 0.754,
+        "6": 0.734
+      },
+      "displayOrder": 9
+    },
+    {
+      "id": "tsr_010",
+      "name": "黄金降臨成功時 報酬ポイント振り分け 10pt",
+      "probabilities": {
+        "1": 0.109,
+        "2": 0.113,
+        "3": 0.113,
+        "4": 0.117,
+        "5": 0.137,
+        "6": 0.148
+      },
+      "displayOrder": 10
+    },
+    {
+      "id": "tsr_011",
+      "name": "黄金降臨成功時 報酬ポイント振り分け 15pt",
+      "probabilities": {
+        "1": 0.02,
+        "2": 0.02,
+        "3": 0.02,
+        "4": 0.02,
+        "5": 0.023,
+        "6": 0.023
+      },
+      "displayOrder": 11
+    },
+    {
+      "id": "tsr_012",
+      "name": "黄金降臨成功時 報酬ポイント振り分け 20pt",
+      "probabilities": {
+        "1": 0.066,
+        "2": 0.066,
+        "3": 0.066,
+        "4": 0.074,
+        "5": 0.086,
+        "6": 0.094
+      },
+      "displayOrder": 12
+    }
+  ],
+  "notes": "未採用の主な項目: AT終了画面 ブロンズ4人、AT終了画面 走る青銅聖闘士達。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/sanyo-slot/260304/)、一撃(https://1geki.jp/slot/l_seiya_ougon/)、なな徹(https://nana-press.com/kaiseki/machine/1193/)",
+  "description": "サンスリーのスマスロAT機（2026-11-02導入、6段階設定）。CZ/AT初当り・直撃・守護星座・終了画面・クジラッキートロフィー等を収録。一部の値はちょんぼりすたの値（暫定）。"
+}

@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "scope": {
     "from": "2026-01-01",
-    "through": "2026-09-30",
+    "through": "2026-11-30",
     "region": "Japan",
     "kind": "pachislot"
   },
-  "retrievedAt": "2026-09-30",
+  "retrievedAt": "2026-11-30",
   "summary": {
-    "total": 52,
+    "total": 66,
     "existing": 26,
-    "added": 26,
-    "uniqueDataIds": 51,
+    "added": 40,
+    "uniqueDataIds": 65,
     "unresolved": 0
   },
   "monthlyCoverage": [
@@ -68,9 +68,21 @@
       "total": 6,
       "existing": 0,
       "added": 6
+    },
+    {
+      "month": "2026-10",
+      "total": 7,
+      "existing": 0,
+      "added": 7
+    },
+    {
+      "month": "2026-11",
+      "total": 7,
+      "existing": 0,
+      "added": 7
     }
   ],
-  "sourceInterpretation": "P-WORLD月別9本と一撃月別9本を照合し、一撃にない8月1機種はDMMの月別一覧で補完。メーカー主欄はP-WORLD表記。販売元・製造元などの媒体によるメーカー名の差はsourcesの原表記で保持する。",
+  "sourceInterpretation": "P-WORLD月別11本と一撃月別11本を照合し、一撃にない8月1機種はDMMの月別一覧で補完（10〜11月の14機種はP-WORLD・一撃・DMMの3媒体で全件一致）。メーカー主欄はP-WORLD表記。販売元・製造元などの媒体によるメーカー名の差はsourcesの原表記で保持する。",
   "machines": [
     {
       "calendarKey": "l_hokuto_tensei2",
@@ -1613,6 +1625,511 @@
           "maker": "NET（ネット）",
           "introducedAt": "2026-09-07",
           "retrievedAt": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "s_myj6",
+      "name": "マイジャグラーVI",
+      "maker": "北電子",
+      "introducedAt": "2026-10-05",
+      "dataId": "my-juggler6",
+      "catalogName": "マイジャグラーVI",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "マイジャグラーVI",
+          "maker": "北電子",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/s_myj6/",
+          "name": "マイジャグラーⅥ",
+          "maker": "KITA DENSHI（北電子）",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "マイジャグラーⅥ",
+          "maker": "北電子",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_paripikoumei",
+      "name": "スマスロパリピ孔明",
+      "maker": "山佐",
+      "introducedAt": "2026-10-05",
+      "dataId": "paripi-koumei",
+      "catalogName": "スマスロパリピ孔明",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "スマスロパリピ孔明",
+          "maker": "山佐",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_paripikoumei/",
+          "name": "スマスロパリピ孔明",
+          "maker": "YAMASA（山佐）",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "スマスロパリピ孔明",
+          "maker": "山佐",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_jyuuou",
+      "name": "スマスロ 獣王",
+      "maker": "サミー",
+      "introducedAt": "2026-10-05",
+      "dataId": "juo-sumaslo",
+      "catalogName": "スマスロ 獣王",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "スマスロ 獣王",
+          "maker": "サミー",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_jyuuou/",
+          "name": "スマスロ 獣王",
+          "maker": "TAIYO ELEC（タイヨーエレック）",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "スマスロ 獣王",
+          "maker": "サミー",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_tenten",
+      "name": "L転生王女と天才令嬢の魔法革命",
+      "maker": "オリンピアエステート",
+      "introducedAt": "2026-10-05",
+      "dataId": "tenten-mahou",
+      "catalogName": "L転生王女と天才令嬢の魔法革命",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "L転生王女と天才令嬢の魔法革命",
+          "maker": "オリンピアエステート",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_tenten/",
+          "name": "Ｌ転生王女と天才令嬢の魔法革命",
+          "maker": "OLYMPIA ESTATE（オリンピアエステート）",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "L 転生王女と天才令嬢の魔法革命",
+          "maker": "オリンピアエステート",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_mh_sun",
+      "name": "スマスロ モンスターハンターライズ:サンブレイク",
+      "maker": "アデリオン",
+      "introducedAt": "2026-10-05",
+      "dataId": "monhun-sunbreak",
+      "catalogName": "スマスロ モンスターハンターライズ:サンブレイク",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "スマスロ モンスターハンターライズ:サンブレイク",
+          "maker": "アデリオン",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_mh_sun/",
+          "name": "スマスロ モンスターハンターライズ：サンブレイク",
+          "maker": "Adelion（アデリオン）",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "スマスロ モンスターハンターライズ：サンブレイク",
+          "maker": "アデリオン",
+          "introducedAt": "2026-10-05",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_mahoako",
+      "name": "L魔法少女にあこがれて",
+      "maker": "ニューギン",
+      "introducedAt": "2026-10-19",
+      "dataId": "mahoako",
+      "catalogName": "L魔法少女にあこがれて",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "L魔法少女にあこがれて",
+          "maker": "ニューギン",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_mahoako/",
+          "name": "L魔法少女にあこがれて",
+          "maker": "newgin（ニューギン）",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "L魔法少女にあこがれて",
+          "maker": "ニューギン",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_umc",
+      "name": "L海人",
+      "maker": "岡崎産業",
+      "introducedAt": "2026-10-19",
+      "dataId": "uminchu",
+      "catalogName": "L海人",
+      "identityNote": "P-WORLD表記「L海人」と一撃・DMM表記「Lウミンチュ」は同一機種（読みの漢字/カナ表記差）。",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-10",
+          "name": "L海人",
+          "maker": "岡崎産業",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202610/",
+          "machineUrl": "https://1geki.jp/slot/l_umc/",
+          "name": "Ｌウミンチュ",
+          "maker": "OKAZAKI（岡崎産業）",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=10",
+          "name": "Lウミンチュ",
+          "maker": "岡崎産業",
+          "introducedAt": "2026-10-19",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_sao_ggo",
+      "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "maker": "京楽",
+      "introducedAt": "2026-11-02",
+      "dataId": "sao-ggo",
+      "catalogName": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+          "maker": "京楽",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_sao_ggo/",
+          "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+          "maker": "KYORAKU（京楽）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+          "maker": "京楽",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_seiya_ougon",
+      "name": "L聖闘士星矢 黄金十二宮",
+      "maker": "サンスリー",
+      "introducedAt": "2026-11-02",
+      "dataId": "seiya-ougon",
+      "catalogName": "L聖闘士星矢 黄金十二宮",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "L聖闘士星矢 黄金十二宮",
+          "maker": "サンスリー",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_seiya_ougon/",
+          "name": "L聖闘士星矢 黄金十二宮",
+          "maker": "SanThree（サンスリー）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "L聖闘士星矢 黄金十二宮",
+          "maker": "サンスリー",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_ragnador",
+      "name": "スマスロ ラグナドール",
+      "maker": "ミズホ",
+      "introducedAt": "2026-11-02",
+      "dataId": "ragnador",
+      "catalogName": "スマスロ ラグナドール",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "スマスロ ラグナドール",
+          "maker": "ミズホ",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_ragnador/",
+          "name": "スマスロ ラグナドール",
+          "maker": "MIZUHO（ミズホ）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "スマスロ ラグナドール",
+          "maker": "ミズホ",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_vivy",
+      "name": "スロット Vivy ‐Fluorite Eye's Song‐",
+      "maker": "大都技研",
+      "introducedAt": "2026-11-02",
+      "dataId": "vivy",
+      "catalogName": "スロット Vivy ‐Fluorite Eye's Song‐",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "スロット Vivy ‐Fluorite Eye's Song‐",
+          "maker": "大都技研",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_vivy/",
+          "name": "スロット Vivy -Fluorite Eye's Song-",
+          "maker": "Daito（大都技研）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "スロット Vivy -Fluorite Eye's Song-",
+          "maker": "大都技研",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_garo",
+      "name": "L牙狼 闇を照らす者",
+      "maker": "サンセイR&D",
+      "introducedAt": "2026-11-02",
+      "dataId": "garo-yami",
+      "catalogName": "L牙狼 闇を照らす者",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "L牙狼 闇を照らす者",
+          "maker": "サンセイR&D",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_garo/",
+          "name": "L牙狼 闇を照らす者",
+          "maker": "SANSEI LAB（サンセイラボ）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "L牙狼 闇を照らす者",
+          "maker": "サンセイR&D",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_goji_eva2",
+      "name": "Lパチスロ ゴジラ対エヴァンゲリオン 2",
+      "maker": "ビスティ",
+      "introducedAt": "2026-11-02",
+      "dataId": "godzilla-vs-eva2",
+      "catalogName": "Lパチスロ ゴジラ対エヴァンゲリオン 2",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "Lパチスロ ゴジラ対エヴァンゲリオン 2",
+          "maker": "ビスティ",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_goji_eva2/",
+          "name": "Ｌパチスロ ゴジラ対エヴァンゲリオン ２",
+          "maker": "Bisty（ビスティ）",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "Ｌパチスロ ゴジラ対エヴァンゲリオン ２",
+          "maker": "ビスティ",
+          "introducedAt": "2026-11-02",
+          "retrievedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "calendarKey": "l_haisio_re",
+      "name": "スマート沖スロ ハイハイシオサイRe",
+      "maker": "パイオニア",
+      "introducedAt": "2026-11-16",
+      "dataId": "haihai-shiosai-re",
+      "catalogName": "スマート沖スロ ハイハイシオサイRe",
+      "status": "added",
+      "sources": [
+        {
+          "publisher": "P-WORLD",
+          "url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?year_month=2026-11",
+          "name": "スマート沖スロ ハイハイシオサイRe",
+          "maker": "パイオニア",
+          "introducedAt": "2026-11-16",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "一撃",
+          "url": "https://1geki.jp/newmachinecalender/202611/",
+          "machineUrl": "https://1geki.jp/slot/l_haisio_re/",
+          "name": "スマート沖スロ ハイハイシオサイRe",
+          "maker": "PIONEER（パイオニア）",
+          "introducedAt": "2026-11-16",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "publisher": "DMMぱちタウン",
+          "url": "https://p-town.dmm.com/machines/new_calendar?year=2026&month=11",
+          "name": "スマート沖スロ ハイハイシオサイRe",
+          "maker": "パイオニア",
+          "introducedAt": "2026-11-16",
+          "retrievedAt": "2026-11-30"
         }
       ]
     }

@@ -1,0 +1,634 @@
+{
+  "name": "スマスロパリピ孔明",
+  "type": "AT",
+  "roles": [
+    {
+      "name": "ボーナス初当り",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00322685,
+        "2": 0.00333778,
+        "3": 0.00357143,
+        "4": 0.00381679,
+        "5": 0.00410004,
+        "6": 0.00437063
+      }
+    },
+    {
+      "name": "CZ「三歌の礼」",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00270343,
+        "2": 0.00277855,
+        "3": 0.00289352,
+        "4": 0.00301114,
+        "5": 0.00309598,
+        "6": 0.00317662
+      }
+    },
+    {
+      "name": "CZ「英子の試練」",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0014247,
+        "2": 0.00147732,
+        "3": 0.00154131,
+        "4": 0.00164718,
+        "5": 0.00178285,
+        "6": 0.00189251
+      }
+    },
+    {
+      "name": "CZ「石兵八陣」",
+      "hasSettingDiff": true,
+      "displayOrder": 4,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.000552792,
+        "2": 0.000567634,
+        "3": 0.000584624,
+        "4": 0.000639182,
+        "5": 0.000694107,
+        "6": 0.000755059
+      }
+    },
+    {
+      "name": "リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.136986,
+        "2": 0.136986,
+        "3": 0.136986,
+        "4": 0.136986,
+        "5": 0.136986,
+        "6": 0.136986
+      }
+    },
+    {
+      "name": "ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.125,
+        "2": 0.125,
+        "3": 0.125,
+        "4": 0.125,
+        "5": 0.125,
+        "6": 0.125
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0176678,
+        "2": 0.0176678,
+        "3": 0.0176678,
+        "4": 0.0176678,
+        "5": 0.0176678,
+        "6": 0.0176678
+      }
+    },
+    {
+      "name": "チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.00610501,
+        "2": 0.00610501,
+        "3": 0.00610501,
+        "4": 0.00610501,
+        "5": 0.00610501,
+        "6": 0.00610501
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00485201,
+        "2": 0.00485201,
+        "3": 0.00485201,
+        "4": 0.00485201,
+        "5": 0.00485201,
+        "6": 0.00485201
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00167842,
+        "2": 0.00167842,
+        "3": 0.00167842,
+        "4": 0.00167842,
+        "5": 0.00167842,
+        "6": 0.00167842
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "ケロットトロフィー 銅",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "ケロットトロフィー 銀",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "ケロットトロフィー 金",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "ケロットトロフィー ケロット柄",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "ケロットトロフィー 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_006",
+      "name": "獲得枚数表示 222 OVER",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "獲得枚数表示 456 OVER",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "獲得枚数表示 555 OVER",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_009",
+      "name": "獲得枚数表示 803 OVER",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_010",
+      "name": "獲得枚数表示 666 OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_011",
+      "name": "渋谷決戦ボーナス イイネ下3桁 222",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_012",
+      "name": "渋谷決戦ボーナス イイネ下3桁 333",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_013",
+      "name": "渋谷決戦ボーナス イイネ下3桁 246",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_014",
+      "name": "渋谷決戦ボーナス イイネ下3桁 123",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_015",
+      "name": "渋谷決戦ボーナス イイネ下3桁 444",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_016",
+      "name": "渋谷決戦ボーナス イイネ下3桁 456",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_017",
+      "name": "渋谷決戦ボーナス イイネ下3桁 555",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_018",
+      "name": "渋谷決戦ボーナス イイネ下3桁 803",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_019",
+      "name": "渋谷決戦ボーナス イイネ下3桁 666",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_020",
+      "name": "エンディング中レア役 ミニキャラ2人",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_021",
+      "name": "エンディング中レア役 ミニキャラ3人",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_022",
+      "name": "エンディング中レア役 ミニキャラ4人",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_023",
+      "name": "エンディング中レア役 ミニキャラ5人",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_024",
+      "name": "エンディング中レア役 金の孔明",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "ST終了画面 デフォルト①（BBラウンジ）",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "ST終了画面 デフォルト②（英子と孔明・青）",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "ST終了画面 デフォルト③（英子と孔明・黄）",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "ST終了画面 偶数設定示唆(弱)",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_005",
+      "name": "ST終了画面 偶数設定示唆(強)",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_006",
+      "name": "ST終了画面 英子（夕方）",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_007",
+      "name": "ST終了画面 英子（夜）",
+      "type": "st_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_008",
+      "name": "ST終了画面 英子と赤兎馬カンフー",
+      "type": "st_end",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_009",
+      "name": "ST終了画面 太人＆孔明（拳を合わせる）",
+      "type": "st_end",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_010",
+      "name": "ST終了画面 英子と七海",
+      "type": "st_end",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_011",
+      "name": "ST終了画面 孔明（赤背景）",
+      "type": "st_end",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_012",
+      "name": "ST終了画面 ケロット着ぐるみ（カエル）",
+      "type": "st_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "150G以内のボーナス当選期待度",
+      "probabilities": {
+        "1": 0.414,
+        "2": 0.425,
+        "3": 0.456,
+        "4": 0.481,
+        "5": 0.512,
+        "6": 0.539
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "通常滞在時 弱チェリーからのCZ当選率",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.008,
+        "3": 0.008,
+        "4": 0.012,
+        "5": 0.012,
+        "6": 0.016
+      },
+      "displayOrder": 2
+    },
+    {
+      "id": "tsr_003",
+      "name": "通常滞在時 スイカからのCZ当選率",
+      "probabilities": {
+        "1": 0.02,
+        "2": 0.024,
+        "3": 0.028,
+        "4": 0.039,
+        "5": 0.051,
+        "6": 0.063
+      },
+      "displayOrder": 3
+    },
+    {
+      "id": "tsr_004",
+      "name": "通常滞在時 チャンス目からのCZ当選率",
+      "probabilities": {
+        "1": 0.25,
+        "2": 0.262,
+        "3": 0.293,
+        "4": 0.321,
+        "5": 0.355,
+        "6": 0.383
+      },
+      "displayOrder": 4
+    },
+    {
+      "id": "tsr_005",
+      "name": "士気高揚ゾーン 小役揃い時ボーナス期待度（リプレイ・ベル）",
+      "probabilities": {
+        "1": 0.25,
+        "2": 0.27,
+        "3": 0.324,
+        "4": 0.352,
+        "5": 0.402,
+        "6": 0.434
+      },
+      "displayOrder": 5
+    },
+    {
+      "id": "tsr_006",
+      "name": "士気高揚ゾーン 小役揃い時ボーナス期待度（弱チェリー・スイカ）",
+      "probabilities": {
+        "1": 0.406,
+        "2": 0.438,
+        "3": 0.492,
+        "4": 0.531,
+        "5": 0.57,
+        "6": 0.594
+      },
+      "displayOrder": 6
+    },
+    {
+      "id": "tsr_007",
+      "name": "士気高揚ゾーン 小役揃い時ボーナス期待度（チャンス目）",
+      "probabilities": {
+        "1": 0.75,
+        "2": 0.75,
+        "3": 0.75,
+        "4": 0.797,
+        "5": 0.797,
+        "6": 0.797
+      },
+      "displayOrder": 7
+    },
+    {
+      "id": "tsr_008",
+      "name": "英子の試練 成功率（ハズレ）",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.004,
+        "3": 0.008,
+        "4": 0.012,
+        "5": 0.016,
+        "6": 0.02
+      },
+      "displayOrder": 8
+    },
+    {
+      "id": "tsr_009",
+      "name": "英子の試練 成功率（リプレイ・ベル）",
+      "probabilities": {
+        "1": 0.121,
+        "2": 0.125,
+        "3": 0.129,
+        "4": 0.133,
+        "5": 0.137,
+        "6": 0.145
+      },
+      "displayOrder": 9
+    },
+    {
+      "id": "tsr_010",
+      "name": "英子の試練 成功率（弱チェリー・スイカ）",
+      "probabilities": {
+        "1": 0.25,
+        "2": 0.25,
+        "3": 0.25,
+        "4": 0.336,
+        "5": 0.336,
+        "6": 0.375
+      },
+      "displayOrder": 10
+    },
+    {
+      "id": "tsr_011",
+      "name": "英子の試練 成功率（チャンス目）",
+      "probabilities": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.5,
+        "5": 0.5,
+        "6": 0.55
+      },
+      "displayOrder": 11
+    }
+  ],
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/yamasa-slot/263531/)、一撃(https://1geki.jp/slot/l_paripikoumei/)、DMMぱちタウン(https://p-town.dmm.com/machines/5057)",
+  "description": "山佐のスマスロAT機（2026-10-05導入、6段階設定）。AT初当り・CZ確率・小役・ST終了画面・ケロットトロフィー・獲得枚数表示等を収録。"
+}

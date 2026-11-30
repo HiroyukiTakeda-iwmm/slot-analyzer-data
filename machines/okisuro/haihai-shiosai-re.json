@@ -1,0 +1,207 @@
+{
+  "name": "スマート沖スロ ハイハイシオサイRe",
+  "type": "AT",
+  "availableSettings": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+  ],
+  "roles": [
+    {
+      "name": "初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0027465,
+        "2": 0.00281452,
+        "4": 0.00297177,
+        "5": 0.00300481,
+        "6": 0.00307125
+      }
+    },
+    {
+      "name": "BB出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00372024,
+        "2": 0.00381679,
+        "4": 0.00437063,
+        "5": 0.00457247,
+        "6": 0.00501002
+      }
+    },
+    {
+      "name": "RB出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#F44336",
+      "probabilities": {
+        "1": 0.00145222,
+        "2": 0.00149031,
+        "4": 0.00158078,
+        "5": 0.00160462,
+        "6": 0.00164366
+      }
+    },
+    {
+      "name": "ボーナス合算",
+      "hasSettingDiff": true,
+      "displayOrder": 4,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00517331,
+        "2": 0.00530786,
+        "4": 0.00595238,
+        "5": 0.00617665,
+        "6": 0.00665336
+      }
+    },
+    {
+      "name": "3枚ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.125,
+        "2": 0.125,
+        "4": 0.125,
+        "5": 0.125,
+        "6": 0.125
+      }
+    },
+    {
+      "name": "15枚ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.03125,
+        "2": 0.03125,
+        "4": 0.03125,
+        "5": 0.03125,
+        "6": 0.03125
+      }
+    },
+    {
+      "name": "チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0166667,
+        "2": 0.0166667,
+        "4": 0.0166667,
+        "5": 0.0166667,
+        "6": 0.0166667
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0166667,
+        "2": 0.0166667,
+        "4": 0.0166667,
+        "5": 0.0166667,
+        "6": 0.0166667
+      }
+    },
+    {
+      "name": "レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0333333,
+        "2": 0.0333333,
+        "4": 0.0333333,
+        "5": 0.0333333,
+        "6": 0.0333333
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "BB終了時フェザーランプ 緑",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "BB終了時フェザーランプ 紫",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "BB終了時フェザーランプ 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "BB終了時フェザーランプ 白（デフォルト）",
+      "type": "big_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "BB終了時フェザーランプ 青（奇数・高設定示唆）",
+      "type": "big_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "BB終了時フェザーランプ 黄（偶数・高設定示唆）",
+      "type": "big_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "BB終了時フェザーランプ 赤（高設定示唆・強）",
+      "type": "big_end",
+      "hint": "設定示唆"
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "初当りRB後の天国移行率",
+      "probabilities": {
+        "1": 0.039,
+        "2": 0.043,
+        "4": 0.082,
+        "5": 0.098,
+        "6": 0.109
+      },
+      "displayOrder": 1
+    }
+  ],
+  "notes": "未採用の主な項目: ハイシオ天国出現率。設定別の値が不足または採用条件を満たさない項目は推測で補わない。 設定段階は 1・2・4・5・6（設定3非搭載）。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/pionia-slot/268962/)、一撃(https://1geki.jp/slot/l_haisio_re/)、DMMぱちタウン(https://p-town.dmm.com/machines/5090)、なな徹(https://nana-press.com/kaiseki/machine/1248/)",
+  "description": "パイオニアのスマート沖スロAT機（2026-11-16導入、設定3非搭載の5段階設定1・2・4・5・6）。BB/RB/初当り確率・小役・天国移行率・フェザーランプ等を収録。"
+}

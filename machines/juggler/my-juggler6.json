@@ -1,0 +1,41 @@
+{
+  "name": "マイジャグラーVI",
+  "type": "A-type",
+  "roles": [
+    {
+      "name": "BB確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00366166,
+        "2": 0.00369276,
+        "3": 0.00375375,
+        "4": 0.00393701,
+        "5": 0.00416493,
+        "6": 0.00436491
+      }
+    },
+    {
+      "name": "RB確率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#F44336",
+      "probabilities": {
+        "1": 0.00244141,
+        "2": 0.00259403,
+        "3": 0.0029753,
+        "4": 0.00344828,
+        "5": 0.00372301,
+        "6": 0.00436491
+      }
+    }
+  ],
+  "confirmationEvents": [],
+  "notes": "未採用の主な項目: ブドウ。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/kitadenshi/263127/)、一撃(https://1geki.jp/slot/s_myj6/)、DMMぱちタウン(https://p-town.dmm.com/machines/5054)",
+  "description": "北電子のノーマルタイプ（A-type・2026-10-05導入、6段階設定）。全6設定のBIG・REG確率を複数出典で照合して収録。"
+}

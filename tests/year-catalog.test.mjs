@@ -58,7 +58,7 @@ function writeFixture(input) {
 }
 
 describe('2026年導入済みの全対象台帳', () => {
-  it('52掲載行・51データID・9か月を照合して、2筐体共用を許可する', () => {
+  it('66掲載行・65データID・11か月を照合して、2筐体共用を許可する', () => {
     expect(verifyYearCatalog(fixture()).errors).toEqual([]);
   });
 
@@ -72,6 +72,7 @@ describe('2026年導入済みの全対象台帳', () => {
     expect(normalizeMachineName('スマスロ ゴブリンスレイヤーⅡ')).toBe(
       normalizeMachineName('スマスロ ゴブリンスレイヤーII')
     );
+    expect(normalizeMachineName('L海人')).toBe(normalizeMachineName('Ｌウミンチュ'));
     expect(normalizeMachineName('L ULTRAMAN 最終決戦')).not.toBe(
       normalizeMachineName('L ULTRAMAN')
     );
@@ -111,7 +112,7 @@ describe('2026年導入済みの全対象台帳', () => {
         catalog.summary.total -= 1;
         catalog.summary.added -= 1;
       })
-    ).toContain('52件');
+    ).toContain('66件');
   });
 
   it('追加対象をexcludedに偽装できない', () => {
@@ -138,7 +139,7 @@ describe('2026年導入済みの全対象台帳', () => {
     ).toContain('集計');
   });
 
-  it('9か月の欠落、重複月、月別件数の誤りを検出する', () => {
+  it('11か月の欠落、重複月、月別件数の誤りを検出する', () => {
     expect(
       errorsAfter(({ catalog }) => {
         catalog.monthlyCoverage.pop();
@@ -146,7 +147,7 @@ describe('2026年導入済みの全対象台帳', () => {
     ).toContain('月別');
     expect(
       errorsAfter(({ catalog }) => {
-        catalog.monthlyCoverage[8].month = '2026-08';
+        catalog.monthlyCoverage[10].month = '2026-10';
       })
     ).toContain('月別');
     expect(
@@ -157,7 +158,7 @@ describe('2026年導入済みの全対象台帳', () => {
   });
 
   it('日付の範囲外と実在しない日を検出する', () => {
-    for (const date of ['2026-10-01', '2026-02-30', '2026-00-01']) {
+    for (const date of ['2026-12-01', '2026-02-30', '2026-00-01']) {
       expect(
         errorsAfter(({ catalog }) => {
           catalog.machines[0].introducedAt = date;

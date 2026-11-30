@@ -7,16 +7,16 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PERIOD = Object.freeze({
   from: '2026-01-01',
-  through: '2026-09-30',
+  through: '2026-11-30',
   region: 'Japan',
   kind: 'pachislot',
 });
-const MONTH_COUNTS = Object.freeze([4, 6, 2, 9, 5, 4, 7, 9, 6]);
+const MONTH_COUNTS = Object.freeze([4, 6, 2, 9, 5, 4, 7, 9, 6, 7, 7]);
 const TOTAL_COUNTS = Object.freeze({
-  total: 52,
+  total: 66,
   existing: 26,
-  added: 26,
-  uniqueDataIds: 51,
+  added: 40,
+  uniqueDataIds: 65,
   unresolved: 0,
 });
 const VARIANT_MODELS = Object.freeze({
@@ -43,7 +43,8 @@ const nameText = (value) =>
 export function normalizeMachineName(value) {
   return nameText(value)
     .replace(/^(?:スマート沖スロ|スマスロ|lbパチスロ|lパチスロ|パチスロ|スロット|lb|l|s)/u, '')
-    .replace('(うなと)', '');
+    .replace('(うなと)', '')
+    .replace(/^海人$/u, 'ウミンチュ');
 }
 
 function validDate(value) {
@@ -67,7 +68,7 @@ function checkHeader(catalog, errors) {
     !isObject(catalog.scope) ||
     Object.entries(PERIOD).some(([key, value]) => catalog.scope[key] !== value)
   ) {
-    errors.push('対象期間・地域・機種区分は2026-01-01〜2026-09-30の日本のパチスロで固定です');
+    errors.push('対象期間・地域・機種区分は2026-01-01〜2026-11-30の日本のパチスロで固定です');
   }
   if (!validDate(catalog.retrievedAt) || catalog.retrievedAt < PERIOD.through)
     errors.push('台帳の取得日が不正です');
@@ -96,7 +97,7 @@ function countRows(rows) {
 
 function checkSummary(catalog, errors) {
   const counts = countRows(catalog.machines);
-  if (counts.total !== TOTAL_COUNTS.total) errors.push('対象の52件をすべて台帳へ保持してください');
+  if (counts.total !== TOTAL_COUNTS.total) errors.push('対象の66件をすべて台帳へ保持してください');
   if (
     !isObject(catalog.summary) ||
     Object.entries(TOTAL_COUNTS).some(
@@ -112,7 +113,7 @@ function checkMonths(catalog, errors) {
     !Array.isArray(catalog.monthlyCoverage) ||
     catalog.monthlyCoverage.length !== MONTH_COUNTS.length
   ) {
-    errors.push('月別集計は2026年1月〜9月の9件が必要です');
+    errors.push('月別集計は2026年1月〜11月の11件が必要です');
     return;
   }
   for (const [offset, total] of MONTH_COUNTS.entries()) {
@@ -362,7 +363,7 @@ function main(argv) {
     return 1;
   }
   process.stdout.write(
-    '2026年1〜9月の対象台帳: 52行・既存26行・追加26行・51データID、9か月の照合に合格しました\n'
+    '2026年1〜11月の対象台帳: 66行・既存26行・追加40行・65データID、11か月の照合に合格しました\n'
   );
   return 0;
 }

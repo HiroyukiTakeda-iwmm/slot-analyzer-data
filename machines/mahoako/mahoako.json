@@ -1,0 +1,580 @@
+{
+  "name": "L魔法少女にあこがれて",
+  "type": "A+AT",
+  "roles": [
+    {
+      "name": "CZ初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00280112,
+        "2": 0.00299581,
+        "3": 0.00321854,
+        "4": 0.00365898,
+        "5": 0.00411523,
+        "6": 0.00424809
+      }
+    },
+    {
+      "name": "ボーナス確率",
+      "hasSettingDiff": false,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00400641,
+        "2": 0.00400641,
+        "3": 0.00400641,
+        "4": 0.00400641,
+        "5": 0.00400641,
+        "6": 0.00400641
+      }
+    },
+    {
+      "name": "AT初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.002292,
+        "2": 0.00236574,
+        "3": 0.00249128,
+        "4": 0.00283768,
+        "5": 0.00316356,
+        "6": 0.00327118
+      }
+    },
+    {
+      "name": "AT初当たり確率（ボーナス契機抜き）",
+      "hasSettingDiff": true,
+      "displayOrder": 4,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00146908,
+        "2": 0.0015387,
+        "3": 0.001657,
+        "4": 0.00199322,
+        "5": 0.00230415,
+        "6": 0.00241022
+      }
+    },
+    {
+      "name": "突然レギュラーボーナス出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 5,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0000696345,
+        "2": 0.0000853986,
+        "3": 0.000101845,
+        "4": 0.000116607,
+        "5": 0.000132371,
+        "6": 0.000147525
+      }
+    },
+    {
+      "name": "ベル（1枚 or 5枚）",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.15625,
+        "2": 0.15625,
+        "3": 0.15625,
+        "4": 0.15625,
+        "5": 0.15625,
+        "6": 0.15625
+      }
+    },
+    {
+      "name": "リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.119048,
+        "2": 0.119048,
+        "3": 0.119048,
+        "4": 0.119048,
+        "5": 0.119048,
+        "6": 0.119048
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0164204,
+        "2": 0.0164204,
+        "3": 0.0164204,
+        "4": 0.0164204,
+        "5": 0.0164204,
+        "6": 0.0164204
+      }
+    },
+    {
+      "name": "弱スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0115473,
+        "2": 0.0115473,
+        "3": 0.0115473,
+        "4": 0.0115473,
+        "5": 0.0115473,
+        "6": 0.0115473
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0019988,
+        "2": 0.0019988,
+        "3": 0.0019988,
+        "4": 0.0019988,
+        "5": 0.0019988,
+        "6": 0.0019988
+      }
+    },
+    {
+      "name": "強スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 11,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0019988,
+        "2": 0.0019988,
+        "3": 0.0019988,
+        "4": 0.0019988,
+        "5": 0.0019988,
+        "6": 0.0019988
+      }
+    },
+    {
+      "name": "悶えチェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 12,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.000183107,
+        "2": 0.000183107,
+        "3": 0.000183107,
+        "4": 0.000183107,
+        "5": 0.000183107,
+        "6": 0.000183107
+      }
+    },
+    {
+      "name": "悶えスイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 13,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.000183107,
+        "2": 0.000183107,
+        "3": 0.000183107,
+        "4": 0.000183107,
+        "5": 0.000183107,
+        "6": 0.000183107
+      }
+    },
+    {
+      "name": "百合目",
+      "hasSettingDiff": false,
+      "displayOrder": 14,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.01001,
+        "2": 0.01001,
+        "3": 0.01001,
+        "4": 0.01001,
+        "5": 0.01001,
+        "6": 0.01001
+      }
+    },
+    {
+      "name": "リーチ目A",
+      "hasSettingDiff": false,
+      "displayOrder": 15,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0000610352,
+        "2": 0.0000610352,
+        "3": 0.0000610352,
+        "4": 0.0000610352,
+        "5": 0.0000610352,
+        "6": 0.0000610352
+      }
+    },
+    {
+      "name": "リーチ目B",
+      "hasSettingDiff": false,
+      "displayOrder": 16,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0000610352,
+        "2": 0.0000610352,
+        "3": 0.0000610352,
+        "4": 0.0000610352,
+        "5": 0.0000610352,
+        "6": 0.0000610352
+      }
+    },
+    {
+      "name": "リーチ目C",
+      "hasSettingDiff": false,
+      "displayOrder": 17,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.00041198,
+        "2": 0.00041198,
+        "3": 0.00041198,
+        "4": 0.00041198,
+        "5": 0.00041198,
+        "6": 0.00041198
+      }
+    },
+    {
+      "name": "リーチ目D",
+      "hasSettingDiff": false,
+      "displayOrder": 18,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.00041198,
+        "2": 0.00041198,
+        "3": 0.00041198,
+        "4": 0.00041198,
+        "5": 0.00041198,
+        "6": 0.00041198
+      }
+    },
+    {
+      "name": "リーチ目E",
+      "hasSettingDiff": false,
+      "displayOrder": 19,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0000610352,
+        "2": 0.0000610352,
+        "3": 0.0000610352,
+        "4": 0.0000610352,
+        "5": 0.0000610352,
+        "6": 0.0000610352
+      }
+    },
+    {
+      "name": "レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 20,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0333333,
+        "2": 0.0333333,
+        "3": 0.0333333,
+        "4": 0.0333333,
+        "5": 0.0333333,
+        "6": 0.0333333
+      }
+    },
+    {
+      "name": "レア役合算（百合目込み）",
+      "hasSettingDiff": false,
+      "displayOrder": 21,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0423729,
+        "2": 0.0423729,
+        "3": 0.0423729,
+        "4": 0.0423729,
+        "5": 0.0423729,
+        "6": 0.0423729
+      }
+    },
+    {
+      "name": "リーチ目合算",
+      "hasSettingDiff": false,
+      "displayOrder": 22,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00100705,
+        "2": 0.00100705,
+        "3": 0.00100705,
+        "4": 0.00100705,
+        "5": 0.00100705,
+        "6": 0.00100705
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "獲得枚数表示 246枚OVER",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "獲得枚数表示 456枚OVER",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "獲得枚数表示 555枚OVER",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "獲得枚数表示 666枚OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "RBキャラ紹介 ヴァーツ出現",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "2"
+      ]
+    },
+    {
+      "id": "conf_006",
+      "name": "RBキャラ紹介 エノルミータ2人＋シスタギガント",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "RBキャラ紹介 トレスマジア2人＋シスタギガント",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "RBキャラ紹介 エノルミータ2人＋ロードエノルメ",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_009",
+      "name": "RBキャラ紹介 トレスマジア2人＋ロードエノルメ",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_010",
+      "name": "RBキャラ紹介 エノルミータ2人＋マジアベーゼ第二形態",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_011",
+      "name": "RBキャラ紹介 トレスマジア2人＋マジアベーゼ第二形態",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "ギンちゃんトロフィー 銅",
+      "type": "other",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_002",
+      "name": "ギンちゃんトロフィー 銀",
+      "type": "other",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_003",
+      "name": "ギンちゃんトロフィー 金",
+      "type": "other",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_004",
+      "name": "ギンちゃんトロフィー 虎柄",
+      "type": "other",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_005",
+      "name": "ギンちゃんトロフィー 虹",
+      "type": "other",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_006",
+      "name": "ボーナス終了画面 エノルミータ3人",
+      "type": "bonus_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_007",
+      "name": "ボーナス終了画面 トレスマジア3人",
+      "type": "bonus_end",
+      "hint": "設定示唆"
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "CZ種別振り分け トランスマジア",
+      "probabilities": {
+        "1": 0.758,
+        "2": 0.754,
+        "3": 0.734,
+        "4": 0.676,
+        "5": 0.656,
+        "6": 0.648
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "CZ種別振り分け パネルアタック",
+      "probabilities": {
+        "1": 0.238,
+        "2": 0.242,
+        "3": 0.262,
+        "4": 0.316,
+        "5": 0.336,
+        "6": 0.344
+      },
+      "displayOrder": 2
+    },
+    {
+      "id": "tsr_003",
+      "name": "CZ種別振り分け ヴェナリータ",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.004,
+        "3": 0.004,
+        "4": 0.008,
+        "5": 0.008,
+        "6": 0.008
+      },
+      "displayOrder": 3
+    },
+    {
+      "id": "tsr_004",
+      "name": "パネルアタックキャラ選択率 アズール",
+      "probabilities": {
+        "1": 0.44,
+        "2": 0.36,
+        "3": 0.385,
+        "4": 0.315,
+        "5": 0.33,
+        "6": 0.27
+      },
+      "displayOrder": 4
+    },
+    {
+      "id": "tsr_005",
+      "name": "パネルアタックキャラ選択率 サルファ",
+      "probabilities": {
+        "1": 0.36,
+        "2": 0.44,
+        "3": 0.315,
+        "4": 0.385,
+        "5": 0.27,
+        "6": 0.33
+      },
+      "displayOrder": 5
+    },
+    {
+      "id": "tsr_006",
+      "name": "パネルアタックキャラ選択率 マゼンタ",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.3,
+        "4": 0.3,
+        "5": 0.4,
+        "6": 0.4
+      },
+      "displayOrder": 6
+    }
+  ],
+  "notes": "未採用の主な項目: 百合メーターMAX時CZ当選率（通常時）、百合メーターMAX時CZ当選率（設定変更時・AT後初回）、ボーナス終了画面 トレスマジア3人（後ろ姿）、ボーナス終了画面 トレスマジア（逆光）、ボーナス終了画面 エノルミータ＆ロード団、ボーナス終了画面 エノルミータ集合、ボーナス終了画面 エノルミータ3人（ソファ）、ボーナス終了画面 エノルミータ（夜の街）ほか計14件。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/newgin-slot/264698/)、一撃(https://1geki.jp/slot/l_mahoako/)、なな徹(https://nana-press.com/kaiseki/machine/1241/)",
+  "description": "ニューギンのスマスロA+AT機（2026-10-19導入、6段階設定）。ボーナス・CZ・AT確率・小役・パネルアタック・終了画面・確定演出を収録。"
+}

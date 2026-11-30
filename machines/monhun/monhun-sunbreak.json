@@ -1,0 +1,813 @@
+{
+  "name": "スマスロ モンスターハンターライズ:サンブレイク",
+  "type": "AT",
+  "roles": [
+    {
+      "name": "AT初当り",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00285796,
+        "2": 0.00296736,
+        "3": 0.00312695,
+        "4": 0.00352609,
+        "5": 0.00378788,
+        "6": 0.00412712
+      }
+    },
+    {
+      "name": "CZ「ブレイクゾーン」",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00897666,
+        "2": 0.00919118,
+        "3": 0.0094697,
+        "4": 0.0100705,
+        "5": 0.0102881,
+        "6": 0.0104384
+      }
+    },
+    {
+      "name": "CZ「アイルー福引」",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.000436662,
+        "2": 0.000478377,
+        "3": 0.000549119,
+        "4": 0.000679117,
+        "5": 0.000820143,
+        "6": 0.00102417
+      }
+    },
+    {
+      "name": "猛焔一閃直撃",
+      "hasSettingDiff": true,
+      "displayOrder": 4,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0000614186,
+        "2": 0.0000672246,
+        "3": 0.0000781983,
+        "4": 0.000114915,
+        "5": 0.000157451,
+        "6": 0.000234571
+      }
+    },
+    {
+      "name": "リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.136986,
+        "2": 0.136986,
+        "3": 0.136986,
+        "4": 0.136986,
+        "5": 0.136986,
+        "6": 0.136986
+      }
+    },
+    {
+      "name": "3枚ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.1,
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1,
+        "5": 0.1,
+        "6": 0.1
+      }
+    },
+    {
+      "name": "バラケ3枚役",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0793651,
+        "2": 0.0793651,
+        "3": 0.0793651,
+        "4": 0.0793651,
+        "5": 0.0793651,
+        "6": 0.0793651
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0095057,
+        "2": 0.0095057,
+        "3": 0.0095057,
+        "4": 0.0095057,
+        "5": 0.0095057,
+        "6": 0.0095057
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0095057,
+        "2": 0.0095057,
+        "3": 0.0095057,
+        "4": 0.0095057,
+        "5": 0.0095057,
+        "6": 0.0095057
+      }
+    },
+    {
+      "name": "弱チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.0095057,
+        "2": 0.0095057,
+        "3": 0.0095057,
+        "4": 0.0095057,
+        "5": 0.0095057,
+        "6": 0.0095057
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 11,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00184638,
+        "2": 0.00184638,
+        "3": 0.00184638,
+        "4": 0.00184638,
+        "5": 0.00184638,
+        "6": 0.00184638
+      }
+    },
+    {
+      "name": "強チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 12,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.00152579,
+        "2": 0.00152579,
+        "3": 0.00152579,
+        "4": 0.00152579,
+        "5": 0.00152579,
+        "6": 0.00152579
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "エンタトロフィー 銅",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "エンタトロフィー 銀",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "エンタトロフィー 金",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "エンタトロフィー 紅葉柄",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "エンタトロフィー 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_006",
+      "name": "獲得枚数表示 222枚 OVER",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "獲得枚数表示 246枚 OVER",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "獲得枚数表示 456枚 OVER",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_009",
+      "name": "獲得枚数表示 555枚 OVER",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_010",
+      "name": "獲得枚数表示 666枚 OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_011",
+      "name": "エンディング中スタンプ 銅",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_012",
+      "name": "エンディング中スタンプ 銀",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_013",
+      "name": "エンディング中スタンプ 金",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_014",
+      "name": "エンディング中スタンプ 紅葉柄",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_015",
+      "name": "エンディング中スタンプ 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_016",
+      "name": "盟勇クエスト討伐パート3G目 エンタライオンカットイン",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "AT終了画面 ジェイ",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "AT終了画面 アルロー",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "AT終了画面 ガレアス",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "AT終了画面 ロンディーネ",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_005",
+      "name": "AT終了画面 ルーチカ",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_006",
+      "name": "AT終了画面 フィオレーネ＆オトモアイルー",
+      "type": "at_end",
+      "probabilities": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.1,
+        "5": 0.1,
+        "6": 0.1
+      }
+    },
+    {
+      "id": "screen_007",
+      "name": "AT終了画面 チッチェ＆オトモアイルー＆ガルク",
+      "type": "at_end",
+      "probabilities": {
+        "1": 0.005,
+        "2": 0.01,
+        "3": 0.02,
+        "4": 0.033,
+        "5": 0.039,
+        "6": 0.05
+      }
+    },
+    {
+      "id": "screen_008",
+      "name": "AT終了画面 フィオレーネ＆ロンディーネ",
+      "type": "at_end",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "2"
+      ]
+    },
+    {
+      "id": "screen_009",
+      "name": "AT終了画面 ジェイ＆アルロー＆ガレアス",
+      "type": "at_end",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "3"
+      ]
+    },
+    {
+      "id": "screen_010",
+      "name": "AT終了画面 ヒノエ＆ミノト",
+      "type": "at_end",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_011",
+      "name": "AT終了画面 全員集合",
+      "type": "at_end",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_012",
+      "name": "AT終了画面 エンタライオン",
+      "type": "at_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "弱レア役BZ当選率（通常）",
+      "probabilities": {
+        "1": 0.098,
+        "2": 0.105,
+        "3": 0.117,
+        "4": 0.141,
+        "5": 0.148,
+        "6": 0.164
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "弱レア役BZ当選率（高確）",
+      "probabilities": {
+        "1": 0.332,
+        "2": 0.344,
+        "3": 0.359,
+        "4": 0.383,
+        "5": 0.402,
+        "6": 0.422
+      },
+      "displayOrder": 2
+    },
+    {
+      "id": "tsr_003",
+      "name": "弱レア役BZ当選率（超高確）",
+      "probabilities": {
+        "1": 0.668,
+        "2": 0.676,
+        "3": 0.695,
+        "4": 0.766,
+        "5": 0.773,
+        "6": 0.789
+      },
+      "displayOrder": 3
+    },
+    {
+      "id": "tsr_004",
+      "name": "強レア役BZ当選率（通常）",
+      "probabilities": {
+        "1": 0.332,
+        "2": 0.344,
+        "3": 0.359,
+        "4": 0.383,
+        "5": 0.402,
+        "6": 0.422
+      },
+      "displayOrder": 4
+    },
+    {
+      "id": "tsr_005",
+      "name": "強レア役BZ当選率（高確）",
+      "probabilities": {
+        "1": 0.668,
+        "2": 0.68,
+        "3": 0.695,
+        "4": 0.719,
+        "5": 0.742,
+        "6": 0.766
+      },
+      "displayOrder": 5
+    },
+    {
+      "id": "tsr_006",
+      "name": "規定周期到達時 アイルー福引選択率",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.215,
+        "3": 0.242,
+        "4": 0.281,
+        "5": 0.328,
+        "6": 0.395
+      },
+      "displayOrder": 6
+    },
+    {
+      "id": "tsr_007",
+      "name": "オトモ潜水艇 規定周期選択率（1周期）",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.203,
+        "3": 0.207,
+        "4": 0.223,
+        "5": 0.234,
+        "6": 0.25
+      },
+      "displayOrder": 7
+    },
+    {
+      "id": "tsr_008",
+      "name": "オトモ潜水艇 規定周期選択率（2周期）",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.211,
+        "3": 0.227,
+        "4": 0.266,
+        "5": 0.285,
+        "6": 0.305
+      },
+      "displayOrder": 8
+    },
+    {
+      "id": "tsr_009",
+      "name": "オトモ潜水艇 規定周期選択率（3周期）",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.207,
+        "3": 0.215,
+        "4": 0.23,
+        "5": 0.238,
+        "6": 0.25
+      },
+      "displayOrder": 9
+    },
+    {
+      "id": "tsr_010",
+      "name": "オトモ潜水艇 規定周期選択率（4周期）",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.184,
+        "3": 0.164,
+        "4": 0.137,
+        "5": 0.117,
+        "6": 0.098
+      },
+      "displayOrder": 10
+    },
+    {
+      "id": "tsr_011",
+      "name": "オトモ潜水艇 規定周期選択率（5周期）",
+      "probabilities": {
+        "1": 0.2,
+        "2": 0.195,
+        "3": 0.188,
+        "4": 0.145,
+        "5": 0.125,
+        "6": 0.098
+      },
+      "displayOrder": 11
+    },
+    {
+      "id": "tsr_012",
+      "name": "弱レア役BZ当選時 猛焔一閃直撃率",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.004,
+        "3": 0.004,
+        "4": 0.008,
+        "5": 0.012,
+        "6": 0.02
+      },
+      "displayOrder": 12
+    },
+    {
+      "id": "tsr_013",
+      "name": "強レア役BZ当選時 猛焔一閃直撃率",
+      "probabilities": {
+        "1": 0.016,
+        "2": 0.02,
+        "3": 0.027,
+        "4": 0.039,
+        "5": 0.055,
+        "6": 0.078
+      },
+      "displayOrder": 13
+    },
+    {
+      "id": "tsr_014",
+      "name": "BZシナリオ選択率（シナリオA）",
+      "probabilities": {
+        "1": 0.32,
+        "2": 0.313,
+        "3": 0.305,
+        "4": 0.281,
+        "5": 0.258,
+        "6": 0.234
+      },
+      "displayOrder": 14
+    },
+    {
+      "id": "tsr_015",
+      "name": "BZシナリオ選択率（シナリオB）",
+      "probabilities": {
+        "1": 0.273,
+        "2": 0.258,
+        "3": 0.242,
+        "4": 0.227,
+        "5": 0.211,
+        "6": 0.195
+      },
+      "displayOrder": 15
+    },
+    {
+      "id": "tsr_016",
+      "name": "BZシナリオ選択率（シナリオC）",
+      "probabilities": {
+        "1": 0.141,
+        "2": 0.141,
+        "3": 0.141,
+        "4": 0.141,
+        "5": 0.141,
+        "6": 0.141
+      },
+      "displayOrder": 16
+    },
+    {
+      "id": "tsr_017",
+      "name": "BZシナリオ選択率（シナリオD）",
+      "probabilities": {
+        "1": 0.125,
+        "2": 0.125,
+        "3": 0.125,
+        "4": 0.125,
+        "5": 0.125,
+        "6": 0.125
+      },
+      "displayOrder": 17
+    },
+    {
+      "id": "tsr_018",
+      "name": "BZシナリオ選択率（シナリオE）",
+      "probabilities": {
+        "1": 0.063,
+        "2": 0.07,
+        "3": 0.078,
+        "4": 0.086,
+        "5": 0.094,
+        "6": 0.102
+      },
+      "displayOrder": 18
+    },
+    {
+      "id": "tsr_019",
+      "name": "BZシナリオ選択率（シナリオF）",
+      "probabilities": {
+        "1": 0.031,
+        "2": 0.035,
+        "3": 0.039,
+        "4": 0.047,
+        "5": 0.055,
+        "6": 0.063
+      },
+      "displayOrder": 19
+    },
+    {
+      "id": "tsr_020",
+      "name": "BZシナリオ選択率（シナリオG）",
+      "probabilities": {
+        "1": 0.031,
+        "2": 0.035,
+        "3": 0.039,
+        "4": 0.047,
+        "5": 0.055,
+        "6": 0.063
+      },
+      "displayOrder": 20
+    },
+    {
+      "id": "tsr_021",
+      "name": "BZシナリオ選択率（シナリオH）",
+      "probabilities": {
+        "1": 0.008,
+        "2": 0.012,
+        "3": 0.016,
+        "4": 0.023,
+        "5": 0.031,
+        "6": 0.039
+      },
+      "displayOrder": 21
+    },
+    {
+      "id": "tsr_022",
+      "name": "BZシナリオ選択率（シナリオI）",
+      "probabilities": {
+        "1": 0.008,
+        "2": 0.012,
+        "3": 0.016,
+        "4": 0.023,
+        "5": 0.031,
+        "6": 0.039
+      },
+      "displayOrder": 22
+    },
+    {
+      "id": "tsr_023",
+      "name": "クエスト成功期待度（QUEST青）",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.004,
+        "3": 0.008,
+        "4": 0.016,
+        "5": 0.023,
+        "6": 0.031
+      },
+      "displayOrder": 23
+    },
+    {
+      "id": "tsr_024",
+      "name": "クエスト成功期待度（QUEST黄）",
+      "probabilities": {
+        "1": 0.016,
+        "2": 0.023,
+        "3": 0.031,
+        "4": 0.055,
+        "5": 0.066,
+        "6": 0.078
+      },
+      "displayOrder": 24
+    },
+    {
+      "id": "tsr_025",
+      "name": "クエスト成功期待度（ライゼクス）",
+      "probabilities": {
+        "1": 0.301,
+        "2": 0.309,
+        "3": 0.32,
+        "4": 0.355,
+        "5": 0.375,
+        "6": 0.398
+      },
+      "displayOrder": 25
+    },
+    {
+      "id": "tsr_026",
+      "name": "クエスト成功期待度（セルレギオス）",
+      "probabilities": {
+        "1": 0.449,
+        "2": 0.457,
+        "3": 0.469,
+        "4": 0.5,
+        "5": 0.523,
+        "6": 0.547
+      },
+      "displayOrder": 26
+    },
+    {
+      "id": "tsr_027",
+      "name": "クエスト成功期待度（オロミドロ亜種）",
+      "probabilities": {
+        "1": 0.598,
+        "2": 0.605,
+        "3": 0.617,
+        "4": 0.664,
+        "5": 0.68,
+        "6": 0.695
+      },
+      "displayOrder": 27
+    },
+    {
+      "id": "tsr_028",
+      "name": "クエスト成功期待度（テオ・テスカトル）",
+      "probabilities": {
+        "1": 0.75,
+        "2": 0.758,
+        "3": 0.766,
+        "4": 0.781,
+        "5": 0.789,
+        "6": 0.797
+      },
+      "displayOrder": 28
+    }
+  ],
+  "notes": "未採用の主な項目: BZ成功期待度、BZ完走期待度。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/enta-slot/264514/)、一撃(https://1geki.jp/slot/l_mh_sun/)、DMMぱちタウン(https://p-town.dmm.com/machines/5095)、なな徹(https://nana-press.com/kaiseki/machine/1216/)",
+  "description": "アデリオンのスマスロAT機（2026-10-05導入、6段階設定）。AT/CZ初当り・小役・BZシナリオ・クエスト期待度・AT終了画面・エンタトロフィー等を収録。"
+}
