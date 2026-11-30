@@ -1,0 +1,573 @@
+{
+  "machineId": "juo-sumaslo",
+  "machineFile": "juo/juo-sumaslo.json",
+  "reviewedAt": "2026-11-30",
+  "sources": [
+    {
+      "key": "chonborista",
+      "kind": "analysis-site",
+      "url": "https://chonborista.com/slot/sammy-slot/263920/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "ichigeki",
+      "kind": "analysis-site",
+      "url": "https://1geki.jp/slot/l_jyuuou/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "dmm",
+      "kind": "analysis-site",
+      "url": "https://p-town.dmm.com/machines/5061",
+      "retrievedAt": "2026-11-30"
+    }
+  ],
+  "items": [
+    {
+      "kind": "role",
+      "name": "サバンナチャンス初当り",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "326.5",
+          "2": "321.6",
+          "4": "295.8",
+          "5": "287.6",
+          "6": "279.7"
+        },
+        "ichigeki": {
+          "1": "326.5",
+          "2": "321.6",
+          "4": "295.8",
+          "5": "287.6",
+          "6": "279.7"
+        }
+      },
+      "adopted": {
+        "1": "326.5",
+        "2": "321.6",
+        "4": "295.8",
+        "5": "287.6",
+        "6": "279.7"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "326.5",
+          "2": "321.6",
+          "4": "295.8",
+          "5": "287.6",
+          "6": "279.7"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "チェリー",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "64",
+          "2": "64",
+          "4": "64",
+          "5": "64",
+          "6": "64"
+        },
+        "ichigeki": {
+          "1": "64",
+          "2": "64",
+          "4": "64",
+          "5": "64",
+          "6": "64"
+        },
+        "dmm": {
+          "1": "64",
+          "2": "64",
+          "4": "64",
+          "5": "64",
+          "6": "64"
+        }
+      },
+      "adopted": {
+        "1": "64",
+        "2": "64",
+        "4": "64",
+        "5": "64",
+        "6": "64"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "64",
+          "2": "64",
+          "4": "64",
+          "5": "64",
+          "6": "64"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "チャンス目",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "128",
+          "2": "128",
+          "4": "128",
+          "5": "128",
+          "6": "128"
+        },
+        "ichigeki": {
+          "1": "128",
+          "2": "128",
+          "4": "128",
+          "5": "128",
+          "6": "128"
+        },
+        "dmm": {
+          "1": "128",
+          "2": "128",
+          "4": "128",
+          "5": "128",
+          "6": "128"
+        }
+      },
+      "adopted": {
+        "1": "128",
+        "2": "128",
+        "4": "128",
+        "5": "128",
+        "6": "128"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "128",
+          "2": "128",
+          "4": "128",
+          "5": "128",
+          "6": "128"
+        }
+      }
+    },
+    {
+      "kind": "trialSuccessRate",
+      "name": "SC高確移行率（チェリー）",
+      "status": "confirmed",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "3.1",
+          "2": "3.5",
+          "4": "5.5",
+          "5": "5.9",
+          "6": "6.3"
+        },
+        "ichigeki": {
+          "1": "3.1",
+          "2": "3.5",
+          "4": "5.5",
+          "5": "5.9",
+          "6": "6.3"
+        },
+        "dmm": {
+          "1": "3.1",
+          "2": "3.5",
+          "4": "5.5",
+          "5": "5.9",
+          "6": "6.3"
+        }
+      },
+      "adopted": {
+        "1": "3.1",
+        "2": "3.5",
+        "4": "5.5",
+        "5": "5.9",
+        "6": "6.3"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "3.1",
+          "2": "3.5",
+          "4": "5.5",
+          "5": "5.9",
+          "6": "6.3"
+        }
+      }
+    },
+    {
+      "kind": "trialSuccessRate",
+      "name": "SC高確移行率（レアリプレイ）",
+      "status": "confirmed",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "20.3",
+          "2": "21.1",
+          "4": "27.3",
+          "5": "30.9",
+          "6": "33.6"
+        },
+        "ichigeki": {
+          "1": "20.3",
+          "2": "21.1",
+          "4": "27.3",
+          "5": "30.9",
+          "6": "33.6"
+        },
+        "dmm": {
+          "1": "20.3",
+          "2": "21.1",
+          "4": "27.3",
+          "5": "30.9",
+          "6": "33.6"
+        }
+      },
+      "adopted": {
+        "1": "20.3",
+        "2": "21.1",
+        "4": "27.3",
+        "5": "30.9",
+        "6": "33.6"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "20.3",
+          "2": "21.1",
+          "4": "27.3",
+          "5": "30.9",
+          "6": "33.6"
+        }
+      }
+    },
+    {
+      "kind": "trialSuccessRate",
+      "name": "SC・SP高確非滞在時 チャンス目からの直撃当選率",
+      "status": "confirmed",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "0.8",
+          "2": "0.8",
+          "4": "2.3",
+          "5": "2.7",
+          "6": "3.1"
+        },
+        "ichigeki": {
+          "1": "0.8",
+          "2": "0.8",
+          "4": "2.3",
+          "5": "2.7",
+          "6": "3.1"
+        },
+        "dmm": {
+          "1": "0.8",
+          "2": "0.8",
+          "4": "2.3",
+          "5": "2.7",
+          "6": "3.1"
+        }
+      },
+      "adopted": {
+        "1": "0.8",
+        "2": "0.8",
+        "4": "2.3",
+        "5": "2.7",
+        "6": "3.1"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "0.8",
+          "2": "0.8",
+          "4": "2.3",
+          "5": "2.7",
+          "6": "3.1"
+        }
+      }
+    },
+    {
+      "kind": "trialSuccessRate",
+      "name": "BIG中マングース左向き",
+      "status": "confirmed",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "60.0",
+          "2": "40.0",
+          "4": "40.0",
+          "5": "60.0",
+          "6": "50.0"
+        },
+        "ichigeki": {
+          "1": "60.0",
+          "2": "40.0",
+          "4": "40.0",
+          "5": "60.0",
+          "6": "50.0"
+        },
+        "dmm": {
+          "1": "60.0",
+          "2": "40.0",
+          "4": "40.0",
+          "5": "60.0",
+          "6": "50.0"
+        }
+      },
+      "adopted": {
+        "1": "60.0",
+        "2": "40.0",
+        "4": "40.0",
+        "5": "60.0",
+        "6": "50.0"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "60.0",
+          "2": "40.0",
+          "4": "40.0",
+          "5": "60.0",
+          "6": "50.0"
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "サミートロフィー 銅",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "2",
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "confirmed": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "サミートロフィー 金",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "サミートロフィー キリン柄",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "サミートロフィー 虹",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "effectCount",
+      "name": "青サバチャン中BGM 白鳥の湖",
+      "status": "confirmed",
+      "unit": "presence",
+      "values": {
+        "chonborista": true,
+        "ichigeki": true,
+        "dmm": true
+      },
+      "adopted": true,
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": true
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "kind": "role",
+      "name": "謎高確移行率",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "1000"
+        },
+        "ichigeki": {
+          "1": "1000"
+        },
+        "dmm": {
+          "1": "1000"
+        }
+      },
+      "reason": "全設定の値がそろった出典が無い（アプリは設定が1つでも欠けた確率があると推定が止まる）"
+    }
+  ],
+  "removed": [],
+  "retiredIds": []
+}

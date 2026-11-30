@@ -1,0 +1,133 @@
+{
+  "machineId": "my-juggler6",
+  "machineFile": "juggler/my-juggler6.json",
+  "reviewedAt": "2026-11-30",
+  "sources": [
+    {
+      "key": "chonborista",
+      "kind": "analysis-site",
+      "url": "https://chonborista.com/slot/kitadenshi/263127/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "ichigeki",
+      "kind": "analysis-site",
+      "url": "https://1geki.jp/slot/s_myj6/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "dmm",
+      "kind": "analysis-site",
+      "url": "https://p-town.dmm.com/machines/5054",
+      "retrievedAt": "2026-11-30"
+    }
+  ],
+  "items": [
+    {
+      "kind": "role",
+      "name": "BB確率",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "273.1",
+          "2": "270.8",
+          "3": "266.4",
+          "4": "254.0",
+          "5": "240.1",
+          "6": "229.1"
+        },
+        "ichigeki": {
+          "1": "273.1",
+          "2": "270.8",
+          "3": "266.4",
+          "4": "254.0",
+          "5": "240.1",
+          "6": "229.1"
+        }
+      },
+      "adopted": {
+        "1": "273.1",
+        "2": "270.8",
+        "3": "266.4",
+        "4": "254.0",
+        "5": "240.1",
+        "6": "229.1"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "273.1",
+          "2": "270.8",
+          "3": "266.4",
+          "4": "254.0",
+          "5": "240.1",
+          "6": "229.1"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "RB確率",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "409.6",
+          "2": "385.5",
+          "3": "336.1",
+          "4": "290.0",
+          "5": "268.6",
+          "6": "229.1"
+        },
+        "ichigeki": {
+          "1": "409.6",
+          "2": "385.5",
+          "3": "336.1",
+          "4": "290.0",
+          "5": "268.6",
+          "6": "229.1"
+        }
+      },
+      "adopted": {
+        "1": "409.6",
+        "2": "385.5",
+        "3": "336.1",
+        "4": "290.0",
+        "5": "268.6",
+        "6": "229.1"
+      },
+      "reread": {
+        "by": "reread-agent-A-2026-11-30",
+        "value": {
+          "1": "409.6",
+          "2": "385.5",
+          "3": "336.1",
+          "4": "290.0",
+          "5": "268.6",
+          "6": "229.1"
+        }
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "kind": "role",
+      "name": "ブドウ",
+      "unit": "denominator",
+      "values": {
+        "dmm": {
+          "1": "5.90",
+          "2": "5.85",
+          "3": "5.80",
+          "4": "5.78",
+          "5": "5.76",
+          "6": "5.66"
+        }
+      },
+      "reason": "全設定がそろった出典が1つだけ（ちょんぼりすた以外）"
+    }
+  ],
+  "removed": [],
+  "retiredIds": []
+}

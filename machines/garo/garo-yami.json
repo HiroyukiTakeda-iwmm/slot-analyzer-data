@@ -1,0 +1,620 @@
+{
+  "name": "L牙狼 闇を照らす者",
+  "type": "AT",
+  "roles": [
+    {
+      "name": "トータルCZ出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0063857,
+        "2": 0.00646831,
+        "3": 0.00660502,
+        "4": 0.00672495,
+        "5": 0.00693481,
+        "6": 0.00708717
+      }
+    },
+    {
+      "name": "ボーナス初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00343525,
+        "2": 0.00352485,
+        "3": 0.00362188,
+        "4": 0.00376223,
+        "5": 0.00385505,
+        "6": 0.00389864
+      }
+    },
+    {
+      "name": "リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 3,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.136986,
+        "2": 0.136986,
+        "3": 0.136986,
+        "4": 0.136986,
+        "5": 0.136986,
+        "6": 0.136986
+      }
+    },
+    {
+      "name": "共通ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 4,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.0729927,
+        "2": 0.0729927,
+        "3": 0.0729927,
+        "4": 0.0729927,
+        "5": 0.0729927,
+        "6": 0.0729927
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0100705,
+        "2": 0.0100705,
+        "3": 0.0100705,
+        "4": 0.0100705,
+        "5": 0.0100705,
+        "6": 0.0100705
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.01001,
+        "2": 0.01001,
+        "3": 0.01001,
+        "4": 0.01001,
+        "5": 0.01001,
+        "6": 0.01001
+      }
+    },
+    {
+      "name": "弱チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.00503525,
+        "2": 0.00503525,
+        "3": 0.00503525,
+        "4": 0.00503525,
+        "5": 0.00503525,
+        "6": 0.00503525
+      }
+    },
+    {
+      "name": "強チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.00335683,
+        "2": 0.00335683,
+        "3": 0.00335683,
+        "4": 0.00335683,
+        "5": 0.00335683,
+        "6": 0.00335683
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0025025,
+        "2": 0.0025025,
+        "3": 0.0025025,
+        "4": 0.0025025,
+        "5": 0.0025025,
+        "6": 0.0025025
+      }
+    },
+    {
+      "name": "弱レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0251256,
+        "2": 0.0251256,
+        "3": 0.0251256,
+        "4": 0.0251256,
+        "5": 0.0251256,
+        "6": 0.0251256
+      }
+    },
+    {
+      "name": "強レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 11,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00585823,
+        "2": 0.00585823,
+        "3": 0.00585823,
+        "4": 0.00585823,
+        "5": 0.00585823,
+        "6": 0.00585823
+      }
+    },
+    {
+      "name": "レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 12,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0309598,
+        "2": 0.0309598,
+        "3": 0.0309598,
+        "4": 0.0309598,
+        "5": 0.0309598,
+        "6": 0.0309598
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "トントントロフィー 銅",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "トントントロフィー 銀",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "トントントロフィー 金",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "トントントロフィー サンセイ柄",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "トントントロフィー 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_006",
+      "name": "獲得枚数表示 246枚OVER",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "獲得枚数表示 456枚OVER",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "獲得枚数表示 555枚OVER",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_009",
+      "name": "獲得枚数表示 666枚OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_010",
+      "name": "獲得枚数表示 999枚OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_011",
+      "name": "3000枚BONUS中 GAROロゴ 全てオレンジ",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_012",
+      "name": "3000枚BONUS中 GAROロゴ 「ARO」がオレンジ",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_013",
+      "name": "3000枚BONUS中 GAROロゴ 「RO」がオレンジ",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_014",
+      "name": "3000枚BONUS中 GAROロゴ 「O」がオレンジ",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_015",
+      "name": "3000枚BONUS中 GAROロゴ 全て虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_016",
+      "name": "3000枚BONUS中 GAROロゴ 「G」が青・「ARO」が黄",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "2"
+      ]
+    },
+    {
+      "id": "conf_017",
+      "name": "3000枚BONUS中 GAROロゴ 「A」が青・「GRO」が黄",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "3"
+      ]
+    },
+    {
+      "id": "conf_018",
+      "name": "3000枚BONUS中 GAROロゴ 「R」が青・「GAO」が黄",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "4"
+      ]
+    },
+    {
+      "id": "conf_019",
+      "name": "ステップアップ文字 友 Lost（次回BIG以上否定時）",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_020",
+      "name": "ステップアップ文字 義 Justice（次回BIG以上否定時）",
+      "confirmedSettings": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_021",
+      "name": "ステップアップ文字 乱 Sonshi（次回BIG以上否定時）",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_022",
+      "name": "ステップアップ文字 switch on!!",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_023",
+      "name": "アイテム転送 魔導紀元史（555G以内・通常Cまでの当選否定時）",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_024",
+      "name": "アイテム転送 金城グループマーク（次のゾーンでの牙狼MODE否定時）",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_025",
+      "name": "アイテム転送 牙狼斬馬剣",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_026",
+      "name": "アイテム転送 プラント（333G以内・通常Eまでの当選否定時）",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_027",
+      "name": "アイテム転送 尊士の剣（222G以内・引き戻しまでの当選否定時）",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_028",
+      "name": "アイテム転送 禁断のオブジェ（777G以内・通常Bまでの当選否定時）",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_029",
+      "name": "アイテム転送 トントン",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "初当りBONUS・金色になれ！終了画面 流牙（デフォルト）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "初当りBONUS・金色になれ！終了画面 莉杏（偶数示唆・弱）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "初当りBONUS・金色になれ！終了画面 符礼（偶数示唆・中）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "初当りBONUS・金色になれ！終了画面 莉杏メイド（偶数示唆・強）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_005",
+      "name": "初当りBONUS・金色になれ！終了画面 燕邦（高設定示唆・弱）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_006",
+      "name": "初当りBONUS・金色になれ！終了画面 リベラ（高設定示唆・中）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_007",
+      "name": "初当りBONUS・金色になれ！終了画面 尊士（高設定示唆・強）",
+      "type": "other",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_008",
+      "name": "初当りBONUS・金色になれ！終了画面 魔導ホラー集合",
+      "type": "other",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_009",
+      "name": "初当りBONUS・金色になれ！終了画面 魔戒騎士集合",
+      "type": "other",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_010",
+      "name": "初当りBONUS・金色になれ！終了画面 金色牙狼",
+      "type": "other",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_011",
+      "name": "究極魔戒RUSH終了画面 牙狼（デフォルト）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_012",
+      "name": "究極魔戒RUSH終了画面 漸（偶数示唆・弱）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_013",
+      "name": "究極魔戒RUSH終了画面 牙射（高設定示唆・弱）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_014",
+      "name": "究極魔戒RUSH終了画面 莉杏",
+      "type": "at_end",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_015",
+      "name": "究極魔戒RUSH終了画面 魔戒騎士集合",
+      "type": "at_end",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_016",
+      "name": "究極魔戒RUSH終了画面 牙狼闇",
+      "type": "at_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "弱レア役 ボーナス直撃当選率",
+      "probabilities": {
+        "1": 0.004,
+        "2": 0.004,
+        "3": 0.004,
+        "4": 0.004,
+        "5": 0.008,
+        "6": 0.012
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "強レア役 ボーナス直撃当選率",
+      "probabilities": {
+        "1": 0.008,
+        "2": 0.008,
+        "3": 0.012,
+        "4": 0.023,
+        "5": 0.031,
+        "6": 0.039
+      },
+      "displayOrder": 2
+    }
+  ],
+  "notes": "未採用の主な項目: 低確滞在時 強レア役CZ当選率、高確滞在時 弱レア役CZ当選率、高確滞在時 強レア役CZ当選率、CZ「牙狼MODE」期待度、特殊CZ「魔界」期待度。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/sansei-slot/270768/)、一撃(https://1geki.jp/slot/l_garo/)、DMMぱちタウン(https://p-town.dmm.com/machines/5121)、なな徹(https://nana-press.com/kaiseki/machine/1251/)",
+  "description": "サンセイR&DのスマスロAT機（2026-11-02導入、6段階設定）。CZ/ボーナス初当り・レア役直撃・終了画面・トントントロフィー・獲得枚数・GAROロゴ等を収録。"
+}

@@ -1,0 +1,424 @@
+{
+  "name": "Lパチスロ ゴジラ対エヴァンゲリオン 2",
+  "type": "AT",
+  "roles": [
+    {
+      "name": "ボーナス初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00426985,
+        "2": 0.00436681,
+        "3": 0.00450857,
+        "4": 0.00483092,
+        "5": 0.00496278,
+        "6": 0.00512821
+      }
+    },
+    {
+      "name": "AT初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00217155,
+        "2": 0.00223964,
+        "3": 0.00235018,
+        "4": 0.00256148,
+        "5": 0.00267237,
+        "6": 0.00281294
+      }
+    },
+    {
+      "name": "月蝕変異発動率",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.000187512,
+        "2": 0.00022899,
+        "3": 0.000267809,
+        "4": 0.000316857,
+        "5": 0.000367647,
+        "6": 0.00041684
+      }
+    },
+    {
+      "name": "ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 4,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.144928,
+        "2": 0.144928,
+        "3": 0.144928,
+        "4": 0.144928,
+        "5": 0.144928,
+        "6": 0.144928
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 5,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0111111,
+        "2": 0.0111111,
+        "3": 0.0111111,
+        "4": 0.0111111,
+        "5": 0.0111111,
+        "6": 0.0111111
+      }
+    },
+    {
+      "name": "スイカ",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#4CAF50",
+      "probabilities": {
+        "1": 0.0078125,
+        "2": 0.0078125,
+        "3": 0.0078125,
+        "4": 0.0078125,
+        "5": 0.0078125,
+        "6": 0.0078125
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00152579,
+        "2": 0.00152579,
+        "3": 0.00152579,
+        "4": 0.00152579,
+        "5": 0.00152579,
+        "6": 0.00152579
+      }
+    },
+    {
+      "name": "チャンス目",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#9C27B0",
+      "probabilities": {
+        "1": 0.00152579,
+        "2": 0.00152579,
+        "3": 0.00152579,
+        "4": 0.00152579,
+        "5": 0.00152579,
+        "6": 0.00152579
+      }
+    },
+    {
+      "name": "G侵食役",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0104712,
+        "2": 0.0104712,
+        "3": 0.0104712,
+        "4": 0.0104712,
+        "5": 0.0104712,
+        "6": 0.0104712
+      }
+    },
+    {
+      "name": "強G侵食役",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.000640861,
+        "2": 0.000640861,
+        "3": 0.000640861,
+        "4": 0.000640861,
+        "5": 0.000640861,
+        "6": 0.000640861
+      }
+    },
+    {
+      "name": "リーチ目役",
+      "hasSettingDiff": false,
+      "displayOrder": 11,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0000610352,
+        "2": 0.0000610352,
+        "3": 0.0000610352,
+        "4": 0.0000610352,
+        "5": 0.0000610352,
+        "6": 0.0000610352
+      }
+    },
+    {
+      "name": "レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 12,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0331126,
+        "2": 0.0331126,
+        "3": 0.0331126,
+        "4": 0.0331126,
+        "5": 0.0331126,
+        "6": 0.0331126
+      }
+    },
+    {
+      "name": "小役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 13,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.178571,
+        "2": 0.178571,
+        "3": 0.178571,
+        "4": 0.178571,
+        "5": 0.178571,
+        "6": 0.178571
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "獲得枚数表示 222枚OVER",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "獲得枚数表示 456枚OVER",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "獲得枚数表示 666枚OVER",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_004",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 44G",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_005",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 55G",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_006",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 66G",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_007",
+      "name": "エンディング中ボイス レイ「ニンニクラーメンチャーシュー抜き」",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_008",
+      "name": "エンディング中ボイス 加持「大人はさ、ズルいくらいがちょうどいいんだ」",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_009",
+      "name": "エンディング中ボイス ゲンドウ「もうすぐ会えるな、ユイ」",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_010",
+      "name": "エンディング中ボイス カヲル「ありがとう 君に会えて 嬉しかったよ」",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_011",
+      "name": "エンディング特殊エピソード ひとときの休暇",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_012",
+      "name": "エンディング特殊エピソード 大花火大会",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_013",
+      "name": "エンディング特殊エピソード 救いし者、渚カヲル",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "ボーナス・AT終了画面 シンジ（奇数示唆）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "ボーナス・AT終了画面 レイ（偶数示唆）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "ボーナス・AT終了画面 マリ（高設定示唆・弱）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "ボーナス・AT終了画面 アスカ（高設定示唆・強）",
+      "type": "at_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_005",
+      "name": "ボーナス・AT終了画面 モスラ",
+      "type": "at_end",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "screen_006",
+      "name": "ボーナス・AT終了画面 Xレイ",
+      "type": "at_end",
+      "confirmedSettings": [],
+      "excludedSettings": [
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "screen_007",
+      "name": "ボーナス・AT終了画面 レイ背景",
+      "type": "at_end",
+      "confirmedSettings": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_008",
+      "name": "ボーナス・AT終了画面 ゴジラ＆初号機",
+      "type": "at_end",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_009",
+      "name": "ボーナス・AT終了画面 全員集合",
+      "type": "at_end",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_010",
+      "name": "ボーナス・AT終了画面 カヲル",
+      "type": "at_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "スイカ成立時CZ当選率",
+      "probabilities": {
+        "1": 0.219,
+        "2": 0.234,
+        "3": 0.25,
+        "4": 0.281,
+        "5": 0.297,
+        "6": 0.313
+      },
+      "displayOrder": 1
+    }
+  ],
+  "notes": "未採用の主な項目: AT後引き戻し当選率。設定別の値が不足または採用条件を満たさない項目は推測で補わない。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/bisty-slot/267113/)、一撃(https://1geki.jp/slot/l_goji_eva2/)、DMMぱちタウン(https://p-town.dmm.com/machines/5119)、なな徹(https://nana-press.com/kaiseki/machine/1247/)",
+  "description": "ビスティのスマスロAT機（2026-11-02導入、6段階設定）。ボーナス/AT初当り・月蝕変異発動率・スイカCZ当選率・終了画面・獲得枚数・確定演出を収録。"
+}

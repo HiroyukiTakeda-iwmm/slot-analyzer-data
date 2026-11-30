@@ -1,0 +1,645 @@
+{
+  "name": "L海人",
+  "type": "AT",
+  "availableSettings": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+  ],
+  "roles": [
+    {
+      "name": "初当たり確率",
+      "hasSettingDiff": true,
+      "displayOrder": 1,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00403714,
+        "2": 0.00411015,
+        "4": 0.00454959,
+        "5": 0.00473934,
+        "6": 0.00481696
+      }
+    },
+    {
+      "name": "BB出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 2,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00708215,
+        "2": 0.00726216,
+        "4": 0.00821018,
+        "5": 0.0088574,
+        "6": 0.00966184
+      }
+    },
+    {
+      "name": "RB出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 3,
+      "color": "#F44336",
+      "probabilities": {
+        "1": 0.00155642,
+        "2": 0.00154226,
+        "4": 0.0015758,
+        "5": 0.001514,
+        "6": 0.0015067
+      }
+    },
+    {
+      "name": "ボーナス合算出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 4,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.00884956,
+        "2": 0.00902527,
+        "4": 0.0100402,
+        "5": 0.0106496,
+        "6": 0.011534
+      }
+    },
+    {
+      "name": "謎当たり（直撃）出現率",
+      "hasSettingDiff": true,
+      "displayOrder": 5,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.000234676,
+        "2": 0.000273808,
+        "4": 0.000560884,
+        "5": 0.000626213,
+        "6": 0.000652358
+      }
+    },
+    {
+      "name": "通常リプレイ",
+      "hasSettingDiff": false,
+      "displayOrder": 6,
+      "color": "#2196F3",
+      "probabilities": {
+        "1": 0.126582,
+        "2": 0.126582,
+        "4": 0.126582,
+        "5": 0.126582,
+        "6": 0.126582
+      }
+    },
+    {
+      "name": "押し順ベル",
+      "hasSettingDiff": false,
+      "displayOrder": 7,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.666667,
+        "2": 0.666667,
+        "4": 0.666667,
+        "5": 0.666667,
+        "6": 0.666667
+      }
+    },
+    {
+      "name": "2枚役（変則ベル）",
+      "hasSettingDiff": false,
+      "displayOrder": 8,
+      "color": "#FFCA28",
+      "probabilities": {
+        "1": 0.0558659,
+        "2": 0.0558659,
+        "4": 0.0558659,
+        "5": 0.0558659,
+        "6": 0.0558659
+      }
+    },
+    {
+      "name": "擬似チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 9,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.0101937,
+        "2": 0.0101937,
+        "4": 0.0101937,
+        "5": 0.0101937,
+        "6": 0.0101937
+      }
+    },
+    {
+      "name": "弱チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 10,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00625782,
+        "2": 0.00625782,
+        "4": 0.00625782,
+        "5": 0.00625782,
+        "6": 0.00625782
+      }
+    },
+    {
+      "name": "オレンジ",
+      "hasSettingDiff": false,
+      "displayOrder": 11,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.0020141,
+        "2": 0.0020141,
+        "4": 0.0020141,
+        "5": 0.0020141,
+        "6": 0.0020141
+      }
+    },
+    {
+      "name": "強チェリー",
+      "hasSettingDiff": false,
+      "displayOrder": 12,
+      "color": "#E91E63",
+      "probabilities": {
+        "1": 0.00125125,
+        "2": 0.00125125,
+        "4": 0.00125125,
+        "5": 0.00125125,
+        "6": 0.00125125
+      }
+    },
+    {
+      "name": "プラム",
+      "hasSettingDiff": false,
+      "displayOrder": 13,
+      "color": "#607D8B",
+      "probabilities": {
+        "1": 0.00073244,
+        "2": 0.00073244,
+        "4": 0.00073244,
+        "5": 0.00073244,
+        "6": 0.00073244
+      }
+    },
+    {
+      "name": "レア役合算",
+      "hasSettingDiff": false,
+      "displayOrder": 14,
+      "color": "#FF9800",
+      "probabilities": {
+        "1": 0.0204499,
+        "2": 0.0204499,
+        "4": 0.0204499,
+        "5": 0.0204499,
+        "6": 0.0204499
+      }
+    }
+  ],
+  "confirmationEvents": [
+    {
+      "id": "conf_001",
+      "name": "BB中 JACセグ 赤",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_002",
+      "name": "BB中 JACセグ 紫",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "conf_003",
+      "name": "BB中 JACセグ 虹",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "endScreens": [
+    {
+      "id": "screen_001",
+      "name": "ボーナス終了時 ENDセグ 白",
+      "type": "bonus_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_002",
+      "name": "ボーナス終了時 ENDセグ 青",
+      "type": "bonus_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_003",
+      "name": "ボーナス終了時 ENDセグ 黄",
+      "type": "bonus_end",
+      "hint": "設定示唆"
+    },
+    {
+      "id": "screen_004",
+      "name": "ボーナス終了時 ENDセグ 緑",
+      "type": "bonus_end",
+      "confirmedSettings": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_005",
+      "name": "ボーナス終了時 ENDセグ 赤",
+      "type": "bonus_end",
+      "confirmedSettings": [
+        "4",
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_006",
+      "name": "ボーナス終了時 ENDセグ 紫",
+      "type": "bonus_end",
+      "confirmedSettings": [
+        "5",
+        "6"
+      ],
+      "excludedSettings": []
+    },
+    {
+      "id": "screen_007",
+      "name": "ボーナス終了時 ENDセグ 虹",
+      "type": "bonus_end",
+      "confirmedSettings": [
+        "6"
+      ],
+      "excludedSettings": []
+    }
+  ],
+  "trialSuccessRates": [
+    {
+      "id": "tsr_001",
+      "name": "ゲーム数契機ボーナス当選時 BB振り分け",
+      "probabilities": {
+        "1": 0.551,
+        "2": 0.563,
+        "4": 0.591,
+        "5": 0.622,
+        "6": 0.626
+      },
+      "displayOrder": 1
+    },
+    {
+      "id": "tsr_002",
+      "name": "その他契機ボーナス当選時 BB振り分け",
+      "probabilities": {
+        "1": 0.449,
+        "2": 0.457,
+        "4": 0.476,
+        "5": 0.496,
+        "6": 0.5
+      },
+      "displayOrder": 2
+    },
+    {
+      "id": "tsr_003",
+      "name": "BB後 222G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.031,
+        "4": 0.043,
+        "5": 0.055,
+        "6": 0.059
+      },
+      "displayOrder": 3
+    },
+    {
+      "id": "tsr_004",
+      "name": "BB後 333G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.063,
+        "2": 0.071,
+        "4": 0.087,
+        "5": 0.102,
+        "6": 0.11
+      },
+      "displayOrder": 4
+    },
+    {
+      "id": "tsr_005",
+      "name": "BB後 444G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.031,
+        "4": 0.043,
+        "5": 0.055,
+        "6": 0.059
+      },
+      "displayOrder": 5
+    },
+    {
+      "id": "tsr_006",
+      "name": "BB後 555G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.063,
+        "2": 0.071,
+        "4": 0.087,
+        "5": 0.102,
+        "6": 0.11
+      },
+      "displayOrder": 6
+    },
+    {
+      "id": "tsr_007",
+      "name": "BB後 666G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.031,
+        "4": 0.043,
+        "5": 0.055,
+        "6": 0.059
+      },
+      "displayOrder": 7
+    },
+    {
+      "id": "tsr_008",
+      "name": "BB後 777G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.252,
+        "2": 0.303,
+        "4": 0.378,
+        "5": 0.449,
+        "6": 0.5
+      },
+      "displayOrder": 8
+    },
+    {
+      "id": "tsr_009",
+      "name": "BB後 888G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.031,
+        "4": 0.043,
+        "5": 0.051,
+        "6": 0.059
+      },
+      "displayOrder": 9
+    },
+    {
+      "id": "tsr_010",
+      "name": "RB後 111G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.205,
+        "2": 0.205,
+        "4": 0.303,
+        "5": 0.319,
+        "6": 0.335
+      },
+      "displayOrder": 10
+    },
+    {
+      "id": "tsr_011",
+      "name": "RB後 222G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.035,
+        "4": 0.047,
+        "5": 0.087,
+        "6": 0.094
+      },
+      "displayOrder": 11
+    },
+    {
+      "id": "tsr_012",
+      "name": "RB後 333G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.063,
+        "2": 0.071,
+        "4": 0.165,
+        "5": 0.303,
+        "6": 0.335
+      },
+      "displayOrder": 12
+    },
+    {
+      "id": "tsr_013",
+      "name": "RB後 444G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.035,
+        "4": 0.047,
+        "5": 0.087,
+        "6": 0.094
+      },
+      "displayOrder": 13
+    },
+    {
+      "id": "tsr_014",
+      "name": "RB後 555G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.063,
+        "2": 0.071,
+        "4": 0.165,
+        "5": 0.303,
+        "6": 0.335
+      },
+      "displayOrder": 14
+    },
+    {
+      "id": "tsr_015",
+      "name": "RB後 666G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.024,
+        "2": 0.035,
+        "4": 0.047,
+        "5": 0.087,
+        "6": 0.094
+      },
+      "displayOrder": 15
+    },
+    {
+      "id": "tsr_016",
+      "name": "設定変更後 111G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.303,
+        "2": 0.303,
+        "4": 0.303,
+        "5": 0.335,
+        "6": 0.335
+      },
+      "displayOrder": 16
+    },
+    {
+      "id": "tsr_017",
+      "name": "設定変更後 222G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.118,
+        "2": 0.126,
+        "4": 0.181,
+        "5": 0.228,
+        "6": 0.252
+      },
+      "displayOrder": 17
+    },
+    {
+      "id": "tsr_018",
+      "name": "設定変更後 333G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.303,
+        "2": 0.303,
+        "4": 0.303,
+        "5": 0.335,
+        "6": 0.335
+      },
+      "displayOrder": 18
+    },
+    {
+      "id": "tsr_019",
+      "name": "設定変更後 444G到達時ボーナス当選率",
+      "probabilities": {
+        "1": 0.118,
+        "2": 0.126,
+        "4": 0.181,
+        "5": 0.228,
+        "6": 0.252
+      },
+      "displayOrder": 19
+    }
+  ],
+  "effectCounts": [
+    {
+      "id": "effect_001",
+      "name": "BB中 JACセグ 黄 出現率（JAC IN1回あたり）",
+      "probabilities": {
+        "1": 0.0625,
+        "2": 0.0662252,
+        "4": 0.0704225,
+        "5": 0.0724638,
+        "6": 0.0740741
+      }
+    },
+    {
+      "id": "effect_002",
+      "name": "BB中 JACセグ 緑 出現率（JAC IN1回あたり）",
+      "probabilities": {
+        "1": 0.015625,
+        "2": 0.0195313,
+        "4": 0.0234192,
+        "5": 0.0273224,
+        "6": 0.03125
+      }
+    },
+    {
+      "id": "effect_003",
+      "name": "BB中 JACセグ 赤 出現率（JAC IN1回あたり）",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0.00195313,
+        "5": 0.00244141,
+        "6": 0.00292997
+      }
+    },
+    {
+      "id": "effect_004",
+      "name": "BB中 JACセグ 紫 出現率（JAC IN1回あたり）",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "5": 0.000976563,
+        "6": 0.00146477
+      }
+    },
+    {
+      "id": "effect_005",
+      "name": "BB中 JACセグ 虹 出現率（JAC IN1回あたり）",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0.000610352
+      }
+    },
+    {
+      "id": "effect_006",
+      "name": "ボーナス終了時 ENDセグ 青 出現率",
+      "probabilities": {
+        "1": 0.025,
+        "2": 0.025974,
+        "4": 0.0269542,
+        "5": 0.027933,
+        "6": 0.0289017
+      }
+    },
+    {
+      "id": "effect_007",
+      "name": "ボーナス終了時 ENDセグ 黄 出現率",
+      "probabilities": {
+        "1": 0.00622665,
+        "2": 0.00622665,
+        "4": 0.010929,
+        "5": 0.015625,
+        "6": 0.02
+      }
+    },
+    {
+      "id": "effect_008",
+      "name": "ボーナス終了時 ENDセグ 緑 出現率",
+      "probabilities": {
+        "1": 0,
+        "2": 0.02,
+        "4": 0.02,
+        "5": 0.02,
+        "6": 0.02
+      }
+    },
+    {
+      "id": "effect_009",
+      "name": "ボーナス終了時 ENDセグ 赤 出現率",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0.00625782,
+        "5": 0.00625782,
+        "6": 0.00625782
+      }
+    },
+    {
+      "id": "effect_010",
+      "name": "ボーナス終了時 ENDセグ 紫 出現率",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "5": 0.00311236,
+        "6": 0.00311236
+      }
+    },
+    {
+      "id": "effect_011",
+      "name": "ボーナス終了時 ENDセグ 虹 出現率",
+      "probabilities": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0.00152579
+      }
+    }
+  ],
+  "notes": "設定段階は 1・2・4・5・6（設定3非搭載）。",
+  "author": "コミュニティ",
+  "version": "1.0",
+  "lastUpdated": "2026-11-30",
+  "source": "ちょんぼりすた(https://chonborista.com/slot/okazaki-slot/265573/)、一撃(https://1geki.jp/slot/l_umc/)、DMMぱちタウン(https://p-town.dmm.com/machines/5111)",
+  "description": "岡崎産業のスマスロAT機（2026-10-19導入、設定3非搭載の5段階設定1・2・4・5・6）。BB/RB/合算・小役・JACセグ・ENDセグ・終了画面等を収録。"
+}

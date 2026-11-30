@@ -1,0 +1,1803 @@
+{
+  "machineId": "godzilla-vs-eva2",
+  "machineFile": "godzilla-vs-eva/godzilla-vs-eva2.json",
+  "reviewedAt": "2026-11-30",
+  "sources": [
+    {
+      "key": "chonborista",
+      "kind": "analysis-site",
+      "url": "https://chonborista.com/slot/bisty-slot/267113/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "ichigeki",
+      "kind": "analysis-site",
+      "url": "https://1geki.jp/slot/l_goji_eva2/",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "dmm",
+      "kind": "analysis-site",
+      "url": "https://p-town.dmm.com/machines/5119",
+      "retrievedAt": "2026-11-30"
+    },
+    {
+      "key": "nana-press",
+      "kind": "analysis-site",
+      "url": "https://nana-press.com/kaiseki/machine/1247/",
+      "retrievedAt": "2026-11-30"
+    }
+  ],
+  "items": [
+    {
+      "kind": "role",
+      "name": "ボーナス初当たり確率",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "234.2",
+          "2": "229.0",
+          "3": "221.8",
+          "4": "207.0",
+          "5": "201.5",
+          "6": "195.0"
+        },
+        "ichigeki": {
+          "1": "234.2",
+          "2": "229.0",
+          "3": "221.8",
+          "4": "207.0",
+          "5": "201.5",
+          "6": "195.0"
+        },
+        "nana-press": {
+          "1": "234.2",
+          "2": "229.0",
+          "3": "221.8",
+          "4": "207.0",
+          "5": "201.5",
+          "6": "195.0"
+        }
+      },
+      "adopted": {
+        "1": "234.2",
+        "2": "229.0",
+        "3": "221.8",
+        "4": "207.0",
+        "5": "201.5",
+        "6": "195.0"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "234.2",
+          "2": "229.0",
+          "3": "221.8",
+          "4": "207.0",
+          "5": "201.5",
+          "6": "195.0"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "AT初当たり確率",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "460.5",
+          "2": "446.5",
+          "3": "425.5",
+          "4": "390.4",
+          "5": "374.2",
+          "6": "355.5"
+        },
+        "ichigeki": {
+          "1": "460.5",
+          "2": "446.5",
+          "3": "425.5",
+          "4": "390.4",
+          "5": "374.2",
+          "6": "355.5"
+        },
+        "nana-press": {
+          "1": "460.5",
+          "2": "446.5",
+          "3": "425.5",
+          "4": "390.4",
+          "5": "374.2",
+          "6": "355.5"
+        }
+      },
+      "adopted": {
+        "1": "460.5",
+        "2": "446.5",
+        "3": "425.5",
+        "4": "390.4",
+        "5": "374.2",
+        "6": "355.5"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "460.5",
+          "2": "446.5",
+          "3": "425.5",
+          "4": "390.4",
+          "5": "374.2",
+          "6": "355.5"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "月蝕変異発動率",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "5333",
+          "2": "4367",
+          "3": "3734",
+          "4": "3156",
+          "5": "2720",
+          "6": "2399"
+        },
+        "ichigeki": {
+          "1": "5333",
+          "2": "4367",
+          "3": "3734",
+          "4": "3156",
+          "5": "2720",
+          "6": "2399"
+        },
+        "dmm": {
+          "1": "5333",
+          "2": "4367",
+          "3": "3734",
+          "4": "3156",
+          "5": "2720",
+          "6": "2399"
+        },
+        "nana-press": {
+          "1": "5333",
+          "6": "2399"
+        }
+      },
+      "adopted": {
+        "1": "5333",
+        "2": "4367",
+        "3": "3734",
+        "4": "3156",
+        "5": "2720",
+        "6": "2399"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "5333",
+          "2": "4367",
+          "3": "3734",
+          "4": "3156",
+          "5": "2720",
+          "6": "2399"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "ベル",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "6.9",
+          "2": "6.9",
+          "3": "6.9",
+          "4": "6.9",
+          "5": "6.9",
+          "6": "6.9"
+        },
+        "ichigeki": {
+          "1": "6.9",
+          "2": "6.9",
+          "3": "6.9",
+          "4": "6.9",
+          "5": "6.9",
+          "6": "6.9"
+        },
+        "dmm": {
+          "1": "6.9",
+          "2": "6.9",
+          "3": "6.9",
+          "4": "6.9",
+          "5": "6.9",
+          "6": "6.9"
+        }
+      },
+      "adopted": {
+        "1": "6.9",
+        "2": "6.9",
+        "3": "6.9",
+        "4": "6.9",
+        "5": "6.9",
+        "6": "6.9"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "6.9",
+          "2": "6.9",
+          "3": "6.9",
+          "4": "6.9",
+          "5": "6.9",
+          "6": "6.9"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "弱チェリー",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "90.0",
+          "2": "90.0",
+          "3": "90.0",
+          "4": "90.0",
+          "5": "90.0",
+          "6": "90.0"
+        },
+        "ichigeki": {
+          "1": "90.0",
+          "2": "90.0",
+          "3": "90.0",
+          "4": "90.0",
+          "5": "90.0",
+          "6": "90.0"
+        },
+        "dmm": {
+          "1": "90.0",
+          "2": "90.0",
+          "3": "90.0",
+          "4": "90.0",
+          "5": "90.0",
+          "6": "90.0"
+        }
+      },
+      "adopted": {
+        "1": "90.0",
+        "2": "90.0",
+        "3": "90.0",
+        "4": "90.0",
+        "5": "90.0",
+        "6": "90.0"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "90.0",
+          "2": "90.0",
+          "3": "90.0",
+          "4": "90.0",
+          "5": "90.0",
+          "6": "90.0"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "スイカ",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "128.0",
+          "2": "128.0",
+          "3": "128.0",
+          "4": "128.0",
+          "5": "128.0",
+          "6": "128.0"
+        },
+        "ichigeki": {
+          "1": "128.0",
+          "2": "128.0",
+          "3": "128.0",
+          "4": "128.0",
+          "5": "128.0",
+          "6": "128.0"
+        },
+        "dmm": {
+          "1": "128.0",
+          "2": "128.0",
+          "3": "128.0",
+          "4": "128.0",
+          "5": "128.0",
+          "6": "128.0"
+        }
+      },
+      "adopted": {
+        "1": "128.0",
+        "2": "128.0",
+        "3": "128.0",
+        "4": "128.0",
+        "5": "128.0",
+        "6": "128.0"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "128.0",
+          "2": "128.0",
+          "3": "128.0",
+          "4": "128.0",
+          "5": "128.0",
+          "6": "128.0"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "強チェリー",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        },
+        "ichigeki": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        },
+        "dmm": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        }
+      },
+      "adopted": {
+        "1": "655.4",
+        "2": "655.4",
+        "3": "655.4",
+        "4": "655.4",
+        "5": "655.4",
+        "6": "655.4"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "チャンス目",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        },
+        "ichigeki": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        },
+        "dmm": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        }
+      },
+      "adopted": {
+        "1": "655.4",
+        "2": "655.4",
+        "3": "655.4",
+        "4": "655.4",
+        "5": "655.4",
+        "6": "655.4"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "655.4",
+          "2": "655.4",
+          "3": "655.4",
+          "4": "655.4",
+          "5": "655.4",
+          "6": "655.4"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "G侵食役",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "95.5",
+          "2": "95.5",
+          "3": "95.5",
+          "4": "95.5",
+          "5": "95.5",
+          "6": "95.5"
+        },
+        "ichigeki": {
+          "1": "95.5",
+          "2": "95.5",
+          "3": "95.5",
+          "4": "95.5",
+          "5": "95.5",
+          "6": "95.5"
+        },
+        "dmm": {
+          "1": "95.5",
+          "2": "95.5",
+          "3": "95.5",
+          "4": "95.5",
+          "5": "95.5",
+          "6": "95.5"
+        }
+      },
+      "adopted": {
+        "1": "95.5",
+        "2": "95.5",
+        "3": "95.5",
+        "4": "95.5",
+        "5": "95.5",
+        "6": "95.5"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "95.5",
+          "2": "95.5",
+          "3": "95.5",
+          "4": "95.5",
+          "5": "95.5",
+          "6": "95.5"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "強G侵食役",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "1560.4",
+          "2": "1560.4",
+          "3": "1560.4",
+          "4": "1560.4",
+          "5": "1560.4",
+          "6": "1560.4"
+        },
+        "ichigeki": {
+          "1": "1560.4",
+          "2": "1560.4",
+          "3": "1560.4",
+          "4": "1560.4",
+          "5": "1560.4",
+          "6": "1560.4"
+        },
+        "dmm": {
+          "1": "1560.4",
+          "2": "1560.4",
+          "3": "1560.4",
+          "4": "1560.4",
+          "5": "1560.4",
+          "6": "1560.4"
+        }
+      },
+      "adopted": {
+        "1": "1560.4",
+        "2": "1560.4",
+        "3": "1560.4",
+        "4": "1560.4",
+        "5": "1560.4",
+        "6": "1560.4"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "1560.4",
+          "2": "1560.4",
+          "3": "1560.4",
+          "4": "1560.4",
+          "5": "1560.4",
+          "6": "1560.4"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "リーチ目役",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "16384.0",
+          "2": "16384.0",
+          "3": "16384.0",
+          "4": "16384.0",
+          "5": "16384.0",
+          "6": "16384.0"
+        },
+        "ichigeki": {
+          "1": "16384.0",
+          "2": "16384.0",
+          "3": "16384.0",
+          "4": "16384.0",
+          "5": "16384.0",
+          "6": "16384.0"
+        },
+        "dmm": {
+          "1": "16384.0",
+          "2": "16384.0",
+          "3": "16384.0",
+          "4": "16384.0",
+          "5": "16384.0",
+          "6": "16384.0"
+        }
+      },
+      "adopted": {
+        "1": "16384.0",
+        "2": "16384.0",
+        "3": "16384.0",
+        "4": "16384.0",
+        "5": "16384.0",
+        "6": "16384.0"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "16384.0",
+          "2": "16384.0",
+          "3": "16384.0",
+          "4": "16384.0",
+          "5": "16384.0",
+          "6": "16384.0"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "レア役合算",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "30.2",
+          "2": "30.2",
+          "3": "30.2",
+          "4": "30.2",
+          "5": "30.2",
+          "6": "30.2"
+        },
+        "ichigeki": {
+          "1": "30.2",
+          "2": "30.2",
+          "3": "30.2",
+          "4": "30.2",
+          "5": "30.2",
+          "6": "30.2"
+        },
+        "dmm": {
+          "1": "30.2",
+          "2": "30.2",
+          "3": "30.2",
+          "4": "30.2",
+          "5": "30.2",
+          "6": "30.2"
+        },
+        "nana-press": {
+          "1": "30.2",
+          "2": "30.2",
+          "3": "30.2",
+          "4": "30.2",
+          "5": "30.2",
+          "6": "30.2"
+        }
+      },
+      "adopted": {
+        "1": "30.2",
+        "2": "30.2",
+        "3": "30.2",
+        "4": "30.2",
+        "5": "30.2",
+        "6": "30.2"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "30.2",
+          "2": "30.2",
+          "3": "30.2",
+          "4": "30.2",
+          "5": "30.2",
+          "6": "30.2"
+        }
+      }
+    },
+    {
+      "kind": "role",
+      "name": "小役合算",
+      "status": "confirmed",
+      "unit": "denominator",
+      "values": {
+        "chonborista": {
+          "1": "5.6",
+          "2": "5.6",
+          "3": "5.6",
+          "4": "5.6",
+          "5": "5.6",
+          "6": "5.6"
+        },
+        "ichigeki": {
+          "1": "5.6",
+          "2": "5.6",
+          "3": "5.6",
+          "4": "5.6",
+          "5": "5.6",
+          "6": "5.6"
+        },
+        "dmm": {
+          "1": "5.6",
+          "2": "5.6",
+          "3": "5.6",
+          "4": "5.6",
+          "5": "5.6",
+          "6": "5.6"
+        }
+      },
+      "adopted": {
+        "1": "5.6",
+        "2": "5.6",
+        "3": "5.6",
+        "4": "5.6",
+        "5": "5.6",
+        "6": "5.6"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "5.6",
+          "2": "5.6",
+          "3": "5.6",
+          "4": "5.6",
+          "5": "5.6",
+          "6": "5.6"
+        }
+      }
+    },
+    {
+      "kind": "trialSuccessRate",
+      "name": "スイカ成立時CZ当選率",
+      "status": "confirmed",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "21.9%",
+          "2": "23.4%",
+          "3": "25.0%",
+          "4": "28.1%",
+          "5": "29.7%",
+          "6": "31.3%"
+        },
+        "ichigeki": {
+          "1": "21.9%",
+          "2": "23.4%",
+          "3": "25.0%",
+          "4": "28.1%",
+          "5": "29.7%",
+          "6": "31.3%"
+        },
+        "dmm": {
+          "1": "21.9%",
+          "2": "23.4%",
+          "3": "25.0%",
+          "4": "28.1%",
+          "5": "29.7%",
+          "6": "31.3%"
+        },
+        "nana-press": {
+          "1": "21.9%",
+          "6": "31.3%"
+        }
+      },
+      "adopted": {
+        "1": "21.9%",
+        "2": "23.4%",
+        "3": "25.0%",
+        "4": "28.1%",
+        "5": "29.7%",
+        "6": "31.3%"
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "1": "21.9",
+          "2": "23.4",
+          "3": "25.0",
+          "4": "28.1",
+          "5": "29.7",
+          "6": "31.3"
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 シンジ（奇数示唆）",
+      "status": "confirmed",
+      "unit": "presence",
+      "values": {
+        "chonborista": true,
+        "ichigeki": true,
+        "dmm": true
+      },
+      "adopted": true,
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": true
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 レイ（偶数示唆）",
+      "status": "confirmed",
+      "unit": "presence",
+      "values": {
+        "chonborista": true,
+        "ichigeki": true,
+        "dmm": true
+      },
+      "adopted": true,
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": true
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 マリ（高設定示唆・弱）",
+      "status": "confirmed",
+      "unit": "presence",
+      "values": {
+        "chonborista": true,
+        "ichigeki": true,
+        "dmm": true
+      },
+      "adopted": true,
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": true
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 アスカ（高設定示唆・強）",
+      "status": "confirmed",
+      "unit": "presence",
+      "values": {
+        "chonborista": true,
+        "ichigeki": true,
+        "dmm": true
+      },
+      "adopted": true,
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": true
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 モスラ",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [],
+          "excluded": [
+            "1",
+            "3"
+          ]
+        },
+        "ichigeki": {
+          "confirmed": [],
+          "excluded": [
+            "1",
+            "3"
+          ]
+        },
+        "dmm": {
+          "confirmed": [],
+          "excluded": [
+            "1",
+            "3"
+          ]
+        }
+      },
+      "adopted": {
+        "confirmed": [],
+        "excluded": [
+          "1",
+          "3"
+        ]
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [],
+          "excluded": [
+            "1",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 Xレイ",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [],
+          "excluded": [
+            "2",
+            "4"
+          ]
+        },
+        "ichigeki": {
+          "confirmed": [],
+          "excluded": [
+            "2",
+            "4"
+          ]
+        },
+        "dmm": {
+          "confirmed": [],
+          "excluded": [
+            "2",
+            "4"
+          ]
+        }
+      },
+      "adopted": {
+        "confirmed": [],
+        "excluded": [
+          "2",
+          "4"
+        ]
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [],
+          "excluded": [
+            "2",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 レイ背景",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 ゴジラ＆初号機",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 全員集合",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "nana-press": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "endScreen",
+      "name": "ボーナス・AT終了画面 カヲル",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "nana-press": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "獲得枚数表示 222枚OVER",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "獲得枚数表示 456枚OVER",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "獲得枚数表示 666枚OVER",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "nana-press": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 44G",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 55G",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "ゴジエヴァアタック モスラ初期G数表示 66G",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング中ボイス レイ「ニンニクラーメンチャーシュー抜き」",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング中ボイス 加持「大人はさ、ズルいくらいがちょうどいいんだ」",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング中ボイス ゲンドウ「もうすぐ会えるな、ユイ」",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング中ボイス カヲル「ありがとう 君に会えて 嬉しかったよ」",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "nana-press": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング特殊エピソード ひとときの休暇",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "2",
+            "4",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "2",
+            "4",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "2",
+            "4",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "2",
+          "4",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "2",
+            "4",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング特殊エピソード 大花火大会",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "4",
+          "5",
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "4",
+            "5",
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    },
+    {
+      "kind": "confirmationEvent",
+      "name": "エンディング特殊エピソード 救いし者、渚カヲル",
+      "status": "confirmed",
+      "unit": "settings",
+      "values": {
+        "chonborista": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "ichigeki": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "dmm": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        },
+        "nana-press": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      },
+      "adopted": {
+        "confirmed": [
+          "6"
+        ],
+        "excluded": []
+      },
+      "reread": {
+        "by": "reread-agent-C-2026-11-30",
+        "value": {
+          "confirmed": [
+            "6"
+          ],
+          "excluded": []
+        }
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "kind": "trialSuccessRate",
+      "name": "AT後引き戻し当選率",
+      "unit": "percent",
+      "values": {
+        "chonborista": {
+          "1": "17.6%"
+        },
+        "dmm": {
+          "1": "17.6%"
+        },
+        "nana-press": {
+          "1": "17.6%"
+        }
+      },
+      "reason": "全設定の値がそろった出典が無い（アプリは設定が1つでも欠けた確率があると推定が止まる）"
+    }
+  ],
+  "removed": [],
+  "retiredIds": []
+}

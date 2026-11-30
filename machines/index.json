@@ -1,6 +1,6 @@
 {
-  "version": "3.12.0",
-  "updatedAt": "2026-09-30T00:00:00Z",
+  "version": "3.13.0",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "machines": [
     {
       "id": "juggler-my-v",
@@ -3001,6 +3001,261 @@
       ],
       "description": "清龍ゲームジャパンのBT機。2026年8月3日導入。全6設定のBIG・REG確率を2媒体で照合。",
       "lastUpdated": "2026-09-30"
+    },
+    {
+      "id": "my-juggler6",
+      "name": "マイジャグラーVI",
+      "type": "A-type",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "juggler/my-juggler6.json",
+      "tags": [
+        "ジャグラー",
+        "Aタイプ",
+        "6号機",
+        "北電子",
+        "6段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "北電子のノーマルタイプ（A-type・2026-10-05導入、6段階設定）。全6設定のBIG・REG確率を複数出典で照合して収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "paripi-koumei",
+      "name": "スマスロパリピ孔明",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "paripi-koumei/paripi-koumei.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "山佐",
+        "6段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "山佐のスマスロAT機（2026-10-05導入、6段階設定）。AT初当り・CZ確率・小役・ST終了画面・ケロットトロフィー・獲得枚数表示等を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "juo-sumaslo",
+      "name": "スマスロ 獣王",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "juo/juo-sumaslo.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "サミー",
+        "5段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "サミーのスマスロAT機（2026-10-05導入、設定3非搭載の5段階設定1・2・4・5・6）。AT初当り・CZ確率・サミートロフィー・特定演出を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "tenten-mahou",
+      "name": "L転生王女と天才令嬢の魔法革命",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "tenten/tenten-mahou.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "オリンピアエステート",
+        "6段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "オリンピアエステートのスマスロAT機（2026-10-05導入、6段階設定）。ボーナス/AT初当り・CZ・小役・各種抽選率・終了画面・スタンプ・獲得枚数を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "monhun-sunbreak",
+      "name": "スマスロ モンスターハンターライズ:サンブレイク",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "monhun/monhun-sunbreak.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "アデリオン",
+        "6段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "アデリオンのスマスロAT機（2026-10-05導入、6段階設定）。AT/CZ初当り・小役・BZシナリオ・クエスト期待度・AT終了画面・エンタトロフィー等を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "mahoako",
+      "name": "L魔法少女にあこがれて",
+      "type": "A+AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "mahoako/mahoako.json",
+      "tags": [
+        "A+AT",
+        "スマスロ",
+        "ニューギン",
+        "6段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "ニューギンのスマスロA+AT機（2026-10-19導入、6段階設定）。ボーナス・CZ・AT確率・小役・パネルアタック・終了画面・確定演出を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "uminchu",
+      "name": "L海人",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "uminchu/uminchu.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "岡崎産業",
+        "5段階設定",
+        "2026年10月",
+        "新台"
+      ],
+      "description": "岡崎産業のスマスロAT機（2026-10-19導入、設定3非搭載の5段階設定1・2・4・5・6）。BB/RB/合算・小役・JACセグ・ENDセグ・終了画面等を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "sao-ggo",
+      "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "sao/sao-ggo.json",
+      "tags": [
+        "AT",
+        "SAO",
+        "スマスロ",
+        "京楽",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "京楽のスマスロAT機（2026-11-02導入、6段階設定）。ボーナス/ST初当り・小役・天国移行率・終了画面・玉ちゃんトロフィー等を収録。一部の値はちょんぼりすたの値（暫定）。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "seiya-ougon",
+      "name": "L聖闘士星矢 黄金十二宮",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "seiya/seiya-ougon.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "サンスリー",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "サンスリーのスマスロAT機（2026-11-02導入、6段階設定）。CZ/AT初当り・直撃・守護星座・終了画面・クジラッキートロフィー等を収録。一部の値はちょんぼりすたの値（暫定）。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "ragnador",
+      "name": "スマスロ ラグナドール",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "ragnador/ragnador.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "ミズホ",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "ミズホのスマスロAT機（2026-11-02導入、6段階設定）。CZ/AT初当り・小役・終了画面・ユニバプレート・サブ液晶ボイス・確定演出を収録。一部の値はちょんぼりすたの値（暫定）。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "vivy",
+      "name": "スロット Vivy ‐Fluorite Eye's Song‐",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "vivy/vivy.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "大都技研",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "大都技研のスマスロAT機（2026-11-02導入、6段階設定）。AT初当り・小役・終了画面・エンディング中ミニキャラ・獲得枚数表示・確定演出を収録。一部の値はちょんぼりすたの値（暫定）。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "garo-yami",
+      "name": "L牙狼 闇を照らす者",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "garo/garo-yami.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "サンセイR&D",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "サンセイR&DのスマスロAT機（2026-11-02導入、6段階設定）。CZ/ボーナス初当り・レア役直撃・終了画面・トントントロフィー・獲得枚数・GAROロゴ等を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "godzilla-vs-eva2",
+      "name": "Lパチスロ ゴジラ対エヴァンゲリオン 2",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "godzilla-vs-eva/godzilla-vs-eva2.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "ビスティ",
+        "6段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "ビスティのスマスロAT機（2026-11-02導入、6段階設定）。ボーナス/AT初当り・月蝕変異発動率・スイカCZ当選率・終了画面・獲得枚数・確定演出を収録。",
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "haihai-shiosai-re",
+      "name": "スマート沖スロ ハイハイシオサイRe",
+      "type": "AT",
+      "author": "コミュニティ",
+      "version": "1.0",
+      "file": "okisuro/haihai-shiosai-re.json",
+      "tags": [
+        "AT",
+        "スマスロ",
+        "沖スロ",
+        "パイオニア",
+        "5段階設定",
+        "2026年11月",
+        "新台"
+      ],
+      "description": "パイオニアのスマート沖スロAT機（2026-11-16導入、設定3非搭載の5段階設定1・2・4・5・6）。BB/RB/初当り確率・小役・天国移行率・フェザーランプ等を収録。",
+      "lastUpdated": "2026-11-30"
     }
   ]
 }
