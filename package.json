@@ -38,7 +38,7 @@
     "check:year-catalog": "node scripts/verify-year-catalog.mjs"
   },
   "dependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1"
   },
   "devDependencies": {
