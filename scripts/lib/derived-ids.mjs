@@ -280,15 +280,16 @@ function missingExplicitIdProblems(base, head) {
 /**
  * index.json の機種について、ID を持つ項目（collectItemIds）の ID を確かめる。
  * - 基準の index.json の機種: 基準と比べる（compareDerivedIds）。index.json から消えた機種も報告する
+ *   （まとめた機種の表にある機種は除く。表の行き先と使い回しは checkMergedMachines が確かめる）
  * - 比べる側の index.json のすべての機種（新しく足した機種も）: 同じ名前の項目に別々の明示の id があるか、
  *   新しく足した確定演出などに明示の id があるか
  *
  * @param {{ readBase: (path: string) => string, readHead: (path: string) => string,
- *   provenanceFiles: Array<{ data: object | null }> }} io
+ *   provenanceFiles: Array<{ data: object | null }>, merged?: Array<{ from: string, to: string }> }} io
  *   readBase / readHead はリポジトリからの相対パスを受け取り、中身を返す。読めなければ例外を投げる
  * @returns {string[]} 問題の説明。空なら問題なし
  */
-export function checkDerivedIds({ readBase, readHead, provenanceFiles }) {
+export function checkDerivedIds({ readBase, readHead, provenanceFiles, merged = [] }) {
   const removedById = removedKeysByMachine(provenanceFiles);
   const retiredById = retiredIdsByMachine(provenanceFiles);
   const baseIndex = JSON.parse(readBase('machines/index.json'));
@@ -302,6 +303,7 @@ export function checkDerivedIds({ readBase, readHead, provenanceFiles }) {
   const baseMachines = new Map();
   for (const entry of baseIndex.machines) {
     if (!headMachines.has(entry.id)) {
+      if (merged.some(({ from }) => from === entry.id)) continue;
       problems.push(`${entry.id}: index.json から機種が消えた`);
       continue;
     }

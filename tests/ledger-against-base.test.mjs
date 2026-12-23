@@ -390,6 +390,7 @@ describe('外した ID の台帳: 3段の PR（外す → 足し直す → 新�
       readHead: reader(head),
       listBase: lister(base),
       loadProvenance: () => provenanceFiles,
+      loadMerged: () => [],
     });
     return [
       ...validated.errors.map((e) => e.message),

@@ -7,6 +7,7 @@ import {
   checkRemovedItems,
   checkRulesAgainstBase,
 } from './rules-against-base.mjs';
+import { checkMergedMachines } from './merged-machines.mjs';
 
 /**
  * git の参照（base）で、フォルダ直下のファイル（フォルダの中のフォルダは除く）のパスを、リポジトリからの
@@ -34,20 +35,28 @@ export function listGitFiles(base, dir, cwd) {
 
 /**
  * main と比べる検査（アプリが作る ID・採否ルール・ID を持たない項目の削除・新しい機種の出典記録・
- * main に記録がある機種の記録の削除・外した ID の台帳）をまとめて実行し、終了コードと表示する行を決める。
+ * main に記録がある機種の記録の削除・外した ID の台帳・まとめた機種の表）をまとめて実行し、終了コードと表示する行を決める。
  *
  * @param {{ base: string, readBase: (path: string) => string, readHead: (path: string) => string,
  *   listBase: (dir: string) => string[],
- *   loadProvenance: () => Array<{ path: string, data: object | null }> }} io
- *   listBase は main のフォルダ直下のファイルのパスを返す（listGitFiles）
+ *   loadProvenance: () => Array<{ path: string, data: object | null }>,
+ *   loadMerged: () => Array<{ from: string, to: string }> }} io
+ *   listBase は main のフォルダ直下のファイルのパスを返す（listGitFiles）。loadMerged は比べる側の表を返す
  * @returns {{ code: 0 | 1 | 2, lines: string[] }} 0 = 問題なし / 1 = 問題あり / 2 = 比べられない
  */
-export function runAgainstBase({ base, readBase, readHead, listBase, loadProvenance }) {
+export function runAgainstBase({ base, readBase, readHead, listBase, loadProvenance, loadMerged }) {
   let problems;
   try {
-    const io = { readBase, readHead, listBase, provenanceFiles: loadProvenance() };
+    const io = {
+      readBase,
+      readHead,
+      listBase,
+      provenanceFiles: loadProvenance(),
+      merged: loadMerged(),
+    };
     problems = [
       ...checkDerivedIds(io),
+      ...checkMergedMachines(io),
       ...checkRulesAgainstBase(io),
       ...checkRemovedItems(io),
       ...checkNewMachineRecords(io),

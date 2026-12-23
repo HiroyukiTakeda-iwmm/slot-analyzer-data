@@ -9,6 +9,8 @@
  * - ID を持たない項目（明示の id の無い確定演出など）を消したら、出典記録の removed に書いてあるか
  * - 新しく足した確定演出などに、明示の id があるか（アプリが取り込むたびに乱数の ID にならないように）
  * - 新しく足した機種に、出典記録があるか
+ * - index.json から機種が消えていないか（まとめた機種の表 config/merged-machines.json にある機種だけは外せる。
+ *   表の行き先があるか、旧 ID を使い回していないか、main の表の行を消していないかも確かめる）
  * - main に出典記録がある機種（比べる側の index.json にも残る機種）の記録（provenance/<機種ID>.json）を消していないか
  * - 出典記録の removed と retiredIds（外した ID の台帳）: 新しく外した項目の previous・appId が main と同じか、
  *   main の記録の retiredIds を消していないか（main の provenance/ も読む）。台帳の ID の再利用は validate が止める
@@ -28,6 +30,7 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { listGitFiles, runAgainstBase } from './lib/against-base.mjs';
 import { loadProvenanceFiles } from './lib/load-provenance.mjs';
+import { MERGED_MACHINES_PATH, parseMergedMachines } from './lib/merged-machines.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -81,6 +84,7 @@ function main() {
     readHead,
     listBase: (dir) => listGitFiles(base, dir, ROOT),
     loadProvenance: () => loadProvenanceFiles(resolve(ROOT, 'provenance')),
+    loadMerged: () => parseMergedMachines(readHead(MERGED_MACHINES_PATH)),
   });
   const print = code === 2 ? console.error : console.log;
   for (const line of lines) print(line);

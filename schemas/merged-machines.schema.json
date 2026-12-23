@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "merged-machines.schema.json",
+  "title": "Merged Machines",
+  "description": "同じ台の重複として一覧から外した機種の表。from が外した機種の ID、to が残した機種の ID。行は足すだけで、消さない・from の ID を使い回さない（npm run check:base が確かめる）",
+  "type": "object",
+  "required": ["machines"],
+  "additionalProperties": false,
+  "properties": {
+    "machines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "mergedAt"],
+        "additionalProperties": false,
+        "properties": {
+          "from": { "type": "string", "minLength": 1 },
+          "to": { "type": "string", "minLength": 1 },
+          "mergedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" }
+        }
+      }
+    }
+  }
+}

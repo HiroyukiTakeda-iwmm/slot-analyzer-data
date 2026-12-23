@@ -2,12 +2,12 @@
 
 SlotAnalyzerアプリが参照するパチスロ機種データです。
 
-**現在の登録台数: 189台** (v3.13.0, 2026-11-30更新)
+**現在の登録台数: 187台** (v3.14.0, 2026-12-24更新)
 
 | タイプ | 台数 |
 | --- | ---: |
 | A-type | 14台 |
-| AT | 146台 |
+| AT | 144台 |
 | A+RT | 2台 |
 | BT | 16台 |
 | A+AT | 5台 |
@@ -16,20 +16,20 @@ SlotAnalyzerアプリが参照するパチスロ機種データです。
 
 ### 品質指標
 
-`node scripts/quality-report.mjs --json` の2026-11-30実測値。
+`node scripts/quality-report.mjs --json` の2026-12-24実測値。
 
 | 指標 | 件数 |
 | --- | ---: |
-| roles（非空） | 187/189 |
-| confirmationEvents（キー） | 189/189 |
-| endScreens（非空） | 165/189 |
-| trialSuccessRates（非空） | 170/189 |
-| description | 189/189 |
-| source | 189/189 |
-| voiceCounts（非空） | 38/189 |
-| provenance（出典記録） | 50/189 |
+| roles（非空） | 185/187 |
+| confirmationEvents（キー） | 187/187 |
+| endScreens（非空） | 163/187 |
+| trialSuccessRates（非空） | 168/187 |
+| description | 187/187 |
+| source | 187/187 |
+| voiceCounts（非空） | 37/187 |
+| provenance（出典記録） | 50/187 |
 
-構造上の分類: Complete 187台 / Provisional 2台 / Incomplete 0台。
+構造上の分類: Complete 185台 / Provisional 2台 / Incomplete 0台。
 
 この自動分類はフィールドの充填状況を測ります。値の確度や鮮度を保証するものではありません。今回追加・見直しした機種は `provenance/` に項目ごとのURL・取得日・採用根拠を保存しています。既存全機種の出典整備は別工程です。
 
@@ -57,13 +57,15 @@ slot-analyzer-data/
 ├── provenance/
 │   └── {machine-id}.json       # 出典記録（項目ごとの出典・取得日・値）
 ├── config/
-│   └── official-domains.json   # メーカーの公式ドメインの一覧（公式の出典の照合）
+│   ├── official-domains.json   # メーカーの公式ドメインの一覧（公式の出典の照合）
+│   └── merged-machines.json    # 重複をまとめて外した機種の表（旧ID → 残したID）
 ├── schemas/
 │   ├── machine.schema.json     # 機種データJSONスキーマ
 │   ├── index.schema.json       # インデックスJSONスキーマ
 │   ├── provenance.schema.json  # 出典記録JSONスキーマ
 │   ├── notes.schema.json       # 抜き出し・読み直しのメモのJSONスキーマ
-│   └── official-domains.schema.json # 公式ドメインの一覧のJSONスキーマ
+│   ├── official-domains.schema.json # 公式ドメインの一覧のJSONスキーマ
+│   └── merged-machines.schema.json # まとめた機種の表のJSONスキーマ
 ├── scripts/
 │   ├── validate.mjs            # バリデーション実行
 │   ├── check-against-base.mjs  # main と比べる検査（アプリが作るID・採否ルール）

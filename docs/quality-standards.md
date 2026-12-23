@@ -220,4 +220,5 @@ node scripts/audit-freshness.mjs  # 鮮度（lastUpdated からの経過日数�
 - 新しく足した機種には出典記録が要る
 - main に出典記録がある機種の記録（`provenance/<機種ID>.json`）を消さない（記録がある機種では記録も直す。機種ごと `index.json` から消した場合は対象外）
 - ID を作る種類で同じ名前の項目には、別々の明示の `id` を付ける
+- `index.json` から機種を消していないか。同じ台の重複をまとめるときだけ、`config/merged-machines.json` に旧 ID とまとめた先を書けば外せる（[data-format.md](data-format.md) の「まとめた機種の表」）
 - 新しく足した確定演出などには明示の `id` が要る

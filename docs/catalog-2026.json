@@ -381,7 +381,7 @@
           "retrievedAt": "2026-09-30"
         }
       ],
-      "identityNote": "公開一覧のスマスロ攻殻機動隊には既存の代表ID koukaku-kidoutai を使用。同名既存IDの統合や削除は行わない。"
+      "identityNote": "公開一覧のスマスロ攻殻機動隊には代表ID koukaku-kidoutai を使用。同じ台の重複だった koukaku-sac2045 と koukaku-sumaslo は 2026-12-24 に統合（config/merged-machines.json）。"
     },
     {
       "calendarKey": "l_thunder_v",

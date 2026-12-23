@@ -20,12 +20,12 @@ slot-analyzer-data で使用するJSONデータの詳細仕様です。
 
 | フィールド    | 型     | 必須   | 説明                                                           |
 | ------------- | ------ | ------ | -------------------------------------------------------------- |
-| `id`          | string | はい   | 一意識別子（kebab-case、ドット許可、例: `"koukaku-sumaslo"`）  |
+| `id`          | string | はい   | 一意識別子（kebab-case、ドット許可、例: `"koukaku-kidoutai"`） |
 | `name`        | string | はい   | 機種の表示名（例: `"スマスロ攻殻機動隊"`）                     |
 | `type`        | string | はい   | 機種タイプ（後述）                                             |
 | `author`      | string | はい   | データ作成者（例: `"community"`, `"コミュニティ"`）            |
 | `version`     | string | はい   | データバージョン（例: `"1.2"`）                                |
-| `file`        | string | はい   | JSONファイルの相対パス（例: `"koukaku/koukaku-sumaslo.json"`） |
+| `file`        | string | はい   | JSONファイルの相対パス（例: `"at/koukaku-kidoutai.json"`）      |
 | `tags`        | array  | いいえ | 検索用タグ（例: `["6号機", "AT"]`）                            |
 | `description` | string | いいえ | 設定差の概要説明                                               |
 | `lastUpdated` | string | いいえ | データの最終更新日（`YYYY-MM-DD`形式）                         |
@@ -603,6 +603,20 @@ validate が確かめること:
 - 明示の `id` を変えない・消さない（`npm run check:base` が止める）
 - 同じ機種の同じ種類で、明示の `id` を重ねない（`npm run validate` の「項目の ID」が止める。種類が違えば同じ `id` でもよい）
 - ID が重なってはいけない範囲は種類ごと（ゾーン内の役とグループ内の終了画面は親ごと）。ID を持つ項目の一覧は `scripts/lib/derived-ids.mjs` の `collectItemIds`
+
+### まとめた機種の表（config/merged-machines.json）
+
+同じ台が別の ID で重複していたときは、1件を残し、外す機種を `index.json` とファイルから消して、この表に1行足す。
+
+```json
+{ "from": "koukaku-sac2045", "to": "koukaku-kidoutai", "mergedAt": "2026-12-24" }
+```
+
+- `from` は外した機種の ID、`to` は残した機種の ID、`mergedAt` はまとめた日（`YYYY-MM-DD`）
+- 残す機種の項目の名前と ID は変えず、足りない項目だけを足す（利用者の記録とのつながりを切らないため）
+- 行は消さない。`from` の ID を別の機種に使わない
+- `npm run check:base` は、この表にある機種だけ `index.json` から外すことを認める。まとめた先が一覧に無い・`from` を使い回している・main の行を消しているときは止める
+- ID でお気に入りなどを保存するアプリ（ハイエナビ）は、同じ読み替えを持つ
 
 ### 記録の決まり（検証器が確かめる）
 

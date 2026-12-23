@@ -65,6 +65,7 @@ const run = (base, head, provenanceFiles = []) =>
     readHead: reader(head),
     listBase: lister(base),
     loadProvenance: () => provenanceFiles,
+    loadMerged: () => [],
   });
 
 describe('runAgainstBase', () => {
@@ -345,6 +346,7 @@ describe('PR を続けて流す（validate と check:base）', () => {
       readHead: reader(head),
       listBase: lister(base),
       loadProvenance: () => provenanceFiles,
+      loadMerged: () => [],
     });
     return [
       ...validated.errors.map((e) => e.message),

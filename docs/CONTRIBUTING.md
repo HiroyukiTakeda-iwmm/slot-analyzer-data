@@ -44,7 +44,7 @@ node scripts/generate-template.mjs \
 | `--name`     | はい   | 機種の正式名称                      | `"スマスロ攻殻機動隊"`                               |
 | `--type`     | はい   | 機種タイプ                          | `AT`, `A-type`, `BT`, `ART`, `A+AT`, `A+RT`, `A+ART` |
 | `--dir`      | はい   | カテゴリディレクトリ名              | `koukaku`, `juggler`                                 |
-| `--id`       | はい   | 機種ID（kebab-case）                | `koukaku-sumaslo`                                    |
+| `--id`       | はい   | 機種ID（kebab-case）                | `koukaku-kidoutai`                                   |
 | `--settings` | いいえ | 設定段階（デフォルト: 1,2,3,4,5,6） | `1,2,4,5,6`                                          |
 
 ### 2. データ記入

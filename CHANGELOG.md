@@ -35,6 +35,28 @@ slot-analyzer-data の変更履歴。iOS SlotAnalyzer アプリとの互換性�
 
 - **破壊的変更: なし**。`machines/` と `index.json` を変えていない（アプリが読むデータは 3.9.0 と同じ）
 
+## [3.14.0] - 2026-12-24
+
+スマスロ攻殻機動隊の重複3件を1件にまとめ、スマスロ サンダーVのボーナス合算を直した（合計187機種）。
+
+### Fixed
+
+- スマスロ サンダーV（1.2）: ボーナス合算の設定1を 1/169.7 → 1/169.3、設定5を 1/149.3 → 1/151.7 に訂正。BIG と REG の合計とも一致する。出典（取得日 2026-12-24、3サイトとも同じ値）: [なな徹](https://nana-press.com/kaiseki/machine/1106/34188/)、[ちょんぼりすた](https://chonborista.com/slot/universal-slot/250050/)、[一撃](https://1geki.jp/slot/l_thunder_v/)。メーカー公式の値は未確認
+- スマスロ攻殻機動隊（1.4）: 説明文のサミートロフィーの虹とキリン柄が逆だったのを訂正（キリン柄は設定5以上、虹は設定6）
+
+### Changed
+
+- `koukaku-sac2045` と `koukaku-sumaslo` は、`koukaku-kidoutai`（スマスロ攻殻機動隊）と同じ台の重複だったため、一覧から外した（根拠: [P-WORLD](https://www.p-world.co.jp/machine/database/10392)、[一撃](https://1geki.jp/slot/l_kokaku/)）
+- `koukaku-kidoutai` に、小役8つ・試行成功率5つ・確定演出3つ・上パネルの終了画面2つ・CZ終了画面を `koukaku-sac2045` から移した。今ある項目の名前と ID は変えていない
+
+### Added
+
+- `config/merged-machines.json`: まとめて外した機種の表。`npm run check:base` は、この表にある機種だけ一覧から外すことを認める
+
+### iOS互換性
+
+- **破壊的変更: なし**。外した2機種で付けた記録は、記録の中の機種データの写しで表示・再開できる
+
 ## [3.13.0] - 2026-11-30
 
 2026年10〜11月導入の新台14機種を出典・独立読み直し付きで追加（合計189機種）。iOS互換維持（破壊的変更なし）。

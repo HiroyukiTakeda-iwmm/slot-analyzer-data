@@ -1,0 +1,6 @@
+{
+  "machines": [
+    { "from": "koukaku-sac2045", "to": "koukaku-kidoutai", "mergedAt": "2026-12-24" },
+    { "from": "koukaku-sumaslo", "to": "koukaku-kidoutai", "mergedAt": "2026-12-24" }
+  ]
+}

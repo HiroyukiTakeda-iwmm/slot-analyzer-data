@@ -20,6 +20,7 @@ import {
 import { migrateV1ToV2 } from '../scripts/migrate-v1-to-v2.mjs';
 import { runAgainstBase } from '../scripts/lib/against-base.mjs';
 import { loadOfficialDomainsFile, loadProvenanceFiles } from '../scripts/lib/load-provenance.mjs';
+import { MERGED_MACHINES_PATH, parseMergedMachines } from '../scripts/lib/merged-machines.mjs';
 import { validateSchemas } from '../scripts/validators/schema-validator.mjs';
 import { validateIndexConsistency } from '../scripts/validators/index-consistency.mjs';
 import { validateProbabilities } from '../scripts/validators/probability-validator.mjs';
@@ -578,6 +579,7 @@ describe.skipIf(noMachineHasPatterns)('実データ（patterns を持つ機種�
           .filter((file) => file.isFile())
           .map((file) => `${dir}/${file.name}`),
       loadProvenance: () => loadProvenanceFiles(resolve(ROOT, 'provenance')),
+      loadMerged: () => parseMergedMachines(readRepo(MERGED_MACHINES_PATH)),
     });
     expect(result).toEqual({ code: 0, lines: [expect.stringContaining('問題なし')] });
   });
