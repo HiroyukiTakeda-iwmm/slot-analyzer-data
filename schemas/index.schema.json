@@ -62,6 +62,7 @@
           },
           "lastUpdated": {
             "type": "string",
+            "format": "date",
             "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
             "description": "データの最終更新日（YYYY-MM-DD形式）"
           }

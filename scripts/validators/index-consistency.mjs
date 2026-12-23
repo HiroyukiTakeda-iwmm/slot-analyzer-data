@@ -27,6 +27,21 @@ export function validateIndexConsistency(machineFiles, indexData) {
     indexIdSet.add(entry.id);
   }
 
+  // ファイル重複チェック（違うIDが同じファイルを指すと、アプリの一覧に同じ機種が2つ並ぶ）
+  const idsByFile = new Map();
+  for (const { file, id } of indexEntries) {
+    idsByFile.set(file, (idsByFile.get(file) ?? new Set()).add(id));
+  }
+  for (const [file, ids] of idsByFile) {
+    if (ids.size < 2) continue;
+    errors.push({
+      file: 'machines/index.json',
+      type: 'index-consistency',
+      severity: 'error',
+      message: `ファイル重複: "${file}" (id: ${[...ids].join(', ')})`,
+    });
+  }
+
   // index → 実ファイル存在チェック
   for (const entry of indexEntries) {
     const filePath = resolve(MACHINES_DIR, entry.file);

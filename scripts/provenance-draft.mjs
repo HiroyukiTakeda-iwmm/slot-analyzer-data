@@ -24,6 +24,7 @@ import { fileURLToPath } from 'url';
 import { collectItemIds } from './lib/derived-ids.mjs';
 import { compileSchema } from './lib/compile-schema.mjs';
 import { loadOfficialDomainsFile } from './lib/load-provenance.mjs';
+import { localDate } from './lib/local-date.mjs';
 import { itemLabel, readNote } from './lib/notes.mjs';
 import {
   draftRecord,
@@ -133,12 +134,6 @@ function readRepository(root, machineId, validateRecord) {
   } catch (e) {
     return { error: `機種ファイルの項目を並べられない: machines/${entry.file}（${e.message}）` };
   }
-}
-
-/** 実行した環境の日付（YYYY-MM-DD） */
-function localDate(date = new Date()) {
-  const pad = (n) => String(n).padStart(2, '0');
-  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
 /** 読めなかったページ（メモの unreadable）の行 */

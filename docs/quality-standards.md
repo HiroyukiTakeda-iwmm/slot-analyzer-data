@@ -41,7 +41,7 @@ slot-analyzer-data における機種データの品質基準とバリデーシ�
 
 ## バリデーションルール
 
-`npm run validate` で実行されるバリデーションは以下の4カテゴリに分かれます。
+`npm run validate` で実行されるバリデーションは以下の3つのレベルに分かれます。
 
 ### Level 1: エラー（修正必須）
 
@@ -53,10 +53,11 @@ slot-analyzer-data における機種データの品質基準とバリデーシ�
 | 必須フィールド              | `name`, `type`, `roles` が存在するか                                               | schema-validator       |
 | 型制約                      | `type` が有効な値（A-type, AT, ART, BT, A+RT, A+AT, A+ART）か                      | schema-validator       |
 | 確率範囲                    | 確率値が 0〜1 の範囲内か                                                           | probability-validator  |
-| 確率一貫性                  | 同一小役の確率が設定順で論理的に一貫しているか                                     | probability-validator  |
+| 確率一貫性                  | 役の `hasSettingDiff` と、設定間の確率の差の有無が一致するか                       | probability-validator  |
 | index整合性                 | `index.json` のエントリと実ファイルが一致するか                                    | index-consistency      |
 | ファイル参照                | `index.json` の `file` パスに実ファイルが存在するか                                | index-consistency      |
-| ID一意性                    | `index.json` 内で `id` が重複していないか                                          | index-consistency      |
+| ID一意性                    | `index.json` 内で `id` が重複せず、違う `id` が同じ `file` を指していないか        | index-consistency      |
+| JSON の構文                 | 機種ファイルを JSON として読めるか                                                 | validate               |
 | 終了画面の設定番号（規則1） | 終了画面（グループの中も）の確定・否定の設定が設定番号だけで、両方に同じ値が無いか | confirmation-validator |
 | 終了画面のパターン（規則2） | 最上位の終了画面の `patterns` の `setting` が設定番号か、`minSetting` が数か       | confirmation-validator |
 | 確定演出の設定番号（規則3） | 確定演出の確定・否定の設定が設定番号だけで、両方に同じ値が無いか                   | confirmation-validator |
@@ -84,11 +85,13 @@ slot-analyzer-data における機種データの品質基準とバリデーシ�
 | ルール                  | 説明                                          | 検出元                 |
 | ----------------------- | --------------------------------------------- | ---------------------- |
 | roles空                 | `roles` 配列が空（小役データなし）            | completeness-validator |
-| endScreens未設定        | 終了画面データがない（A-type/ジャグラー除く） | completeness-validator |
-| trialSuccessRates未設定 | 公表値がなければ省略可。充填率は情報として記録 | completeness-validator |
-| description未記入       | 機種説明がない                                | completeness-validator |
-| source未記入            | データソースが記載されていない                | completeness-validator |
-| バージョン古い          | `version` が `0.x` のまま                     | completeness-validator |
+| confirmationEvents未設定 | `confirmationEvents` のキーが無い             | completeness-validator |
+| endScreens未設定        | 終了画面のキーが無い（A-type/ジャグラー除く） | completeness-validator |
+| バージョン不一致        | `index.json` と機種ファイルの `version` が違う | index-consistency      |
+| displayOrder重複        | 役の `displayOrder` が重なっている            | probability-validator  |
+| availableSettings未設定 | 設定が1〜6でないのに `availableSettings` が無い | probability-validator  |
+
+`trialSuccessRates`・`description`・`source` の未記入は警告にせず、充填率（Level 3）だけを記録します。
 
 ### Level 3: 情報（参考）
 
@@ -143,10 +146,11 @@ slot-analyzer-data における機種データの品質基準とバリデーシ�
 
 ### 確率の論理的一貫性
 
-以下のパターンはエラーとして検出されます:
+以下のパターンは validate では検出されません（正しいデータにもあるため）。値を足す・直すときに、出典と見比べて確かめます:
 
-- **設定N > 設定N+1 かつ低設定が有利でない小役**: 通常、高設定ほど確率が高い（または同じ）小役で、低設定の方が確率が高い場合は誤りの可能性が高い
-- **確率値が 0 または 1**: 0%や100%の確率は通常ありえないため警告
+- **設定の順に並ばない確率**: 高設定ほど確率が高い（または同じ）小役で、途中だけ逆転していれば写し間違いの可能性がある。偶数設定・奇数設定で差をつける機種では正しい
+- **確率値が 0 または 1**: 「その設定では出ない」「必ず当たる」の意味で正しい場合がある
+- **合算と内訳の食い違い**: ボーナス合算が BIG と REG の和と合わない
 
 ## 品質指標
 
@@ -162,7 +166,7 @@ node scripts/quality-report.mjs   # フィールド充填率・品質分類
 node scripts/audit-freshness.mjs  # 鮮度（lastUpdated からの経過日数）
 ```
 
-直近の実測サマリは [README.md](../README.md) の「品質指標」節に転記されている（2026-09-27 時点で 149台）。
+直近の実測サマリは [README.md](../README.md) の「品質指標」節に転記されている（台数もそちらを参照）。
 
 ## 出典と採否の基準（2026-09-26〜）
 

@@ -45,7 +45,12 @@ function findMachineJsonFiles(dir) {
       const relPath = 'machines/' + relative(MACHINES_DIR, fullPath);
       try {
         const data = loadJsonFile(fullPath);
-        results.push({ path: relPath, data });
+        // null は後の検査が「データなし」として読み飛ばすので、ここで読めないファイルにする
+        results.push(
+          data === null
+            ? { path: relPath, data, parseError: '中身が null' }
+            : { path: relPath, data }
+        );
       } catch (e) {
         results.push({
           path: relPath,
@@ -86,7 +91,13 @@ function main() {
     `読み込み: index.json + ${validFiles.length}機種ファイル (パースエラー: ${parseErrors.length})\n`
   );
 
-  let allErrors = [];
+  // 読めない機種ファイルは後の検査に渡せないので、ここで合計に数える（数えないと終了コード 0 になる）
+  let allErrors = parseErrors.map((f) => ({
+    file: f.path,
+    type: 'parse',
+    severity: 'error',
+    message: `機種データとして読めない: ${f.parseError}`,
+  }));
   let allWarnings = [];
 
   // 1. スキーマバリデーション

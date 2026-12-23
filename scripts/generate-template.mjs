@@ -18,6 +18,7 @@
 import { writeFileSync, mkdirSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { localDate } from './lib/local-date.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -66,7 +67,7 @@ function generateTemplate(name, type, settings) {
   template.voiceCounts = [];
   template.author = 'コミュニティ';
   template.version = '1.0';
-  template.lastUpdated = new Date().toISOString().split('T')[0];
+  template.lastUpdated = localDate();
   template.source = '';
   template.description = '';
 
@@ -83,7 +84,7 @@ function generateIndexEntry(id, name, type, dir) {
     file: `${dir}/${id}.json`,
     tags: [type],
     description: '',
-    lastUpdated: new Date().toISOString().split('T')[0],
+    lastUpdated: localDate(),
   };
 }
 

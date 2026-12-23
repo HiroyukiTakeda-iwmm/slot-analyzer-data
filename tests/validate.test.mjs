@@ -66,6 +66,17 @@ describe('schema-validator', () => {
     expect(result.errors.length).toBeGreaterThan(0);
   });
 
+  it('実在しない日付の lastUpdated → エラー（機種ファイルと index.json）', () => {
+    const files = [
+      { path: 'machines/test/test.json', data: { ...validMachine, lastUpdated: '2026-02-30' } },
+    ];
+    const [entry] = validIndex.machines;
+    const index = { ...validIndex, machines: [{ ...entry, lastUpdated: '2026-99-99' }] };
+    const { errors } = validateSchemas(files, index);
+    expect(errors.map((e) => e.file)).toEqual(['machines/index.json', 'machines/test/test.json']);
+    expect(errors.every((e) => e.message.includes('must match format "date"'))).toBe(true);
+  });
+
   it('rolesが空でもスキーマエラーなし', () => {
     const empty = { ...validMachine, roles: [] };
     const result = validateSchemas([{ path: 'machines/test/test.json', data: empty }], validIndex);
@@ -963,6 +974,16 @@ describe('index-consistency', () => {
     };
     const result = validateIndexConsistency([], dupIndex);
     expect(result.errors.some((e) => e.message.includes('ID重複'))).toBe(true);
+  });
+
+  it('違うIDが同じファイルを指す → エラー', () => {
+    const [entry] = validIndex.machines;
+    const dupFile = { ...validIndex, machines: [entry, { ...entry, id: 'another-id' }] };
+    const result = validateIndexConsistency([], dupFile);
+    const messages = result.errors.map((e) => e.message);
+    expect(messages).toContain(
+      'ファイル重複: "test/test-machine.json" (id: test-machine, another-id)'
+    );
   });
 
   it('index.jsonに未登録のファイル → エラー', () => {
