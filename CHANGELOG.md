@@ -42,6 +42,8 @@ slot-analyzer-data の変更履歴。iOS SlotAnalyzer アプリとの互換性�
 ### Fixed
 
 - スマスロ サンダーV（1.2）: ボーナス合算の設定1を 1/169.7 → 1/169.3、設定5を 1/149.3 → 1/151.7 に訂正。BIG と REG の合計とも一致する。出典（取得日 2026-12-24、3サイトとも同じ値）: [なな徹](https://nana-press.com/kaiseki/machine/1106/34188/)、[ちょんぼりすた](https://chonborista.com/slot/universal-slot/250050/)、[一撃](https://1geki.jp/slot/l_thunder_v/)。メーカー公式の値は未確認
+- スマスロ アクダマドライブ（1.1）: CZ・ボーナス・AT の初当りを、設定1〜6とも出典の値に訂正（設定2〜5が違っていて、設定4と5の順が逆だった）。設定2〜5は、CZ が 1/165.3・163.8・159.3・154.8、ボーナスが 1/319.3・315.8・307.0・296.9、AT が 1/550.7・543.6・517.8・487.7。出典（取得日 2026-12-24、2サイトとも同じ値）: [なな徹](https://nana-press.com/kaiseki/machine/1109/34598/)、[一撃](https://1geki.jp/slot/l_akudama_drive/0/)。CZ は [DMMぱちタウン](https://p-town.dmm.com/specials/4938/) も同じ値。メーカー公式の値は未確認
+- Lパチスロ ありふれた職業で世界最強（1.4）: 初当りの設定2〜5を訂正（初当り合算の設定4と5の順が逆だった）。初当り合算は設定2〜4を 1/245・235・220、ミュウボーナスは設定2〜5を 1/513・497・471・455、AT初当りは設定2〜5を 1/382・360・323・301。出典（取得日 2026-12-24、同じ値）: [なな徹](https://nana-press.com/kaiseki/machine/885/27304/)、[一撃](https://1geki.jp/slot/l_arifureta/)。ミュウボーナスと AT初当りは [P-WORLD](https://www.p-world.co.jp/sp/kisyu.cgi?code=10176) も同じ値。メーカー公式の値は未確認
 - スマスロ攻殻機動隊（1.4）: 説明文のサミートロフィーの虹とキリン柄が逆だったのを訂正（キリン柄は設定5以上、虹は設定6）
 
 ### Changed
@@ -51,9 +53,9 @@ slot-analyzer-data の変更履歴。iOS SlotAnalyzer アプリとの互換性�
 
 ### Added
 
+- `npm run audit` に、ボーナス合算と BIG・REG の和の照合を足した。差が 1.5% を超える設定を「注意」として出す（終了コードは変えない。`--json` では `bonusSumMismatches`）
 - `config/merged-machines.json`: まとめて外した機種の表。`npm run check:base` は、この表にある機種だけ一覧から外すことを認める
 
-- `npm run audit` に、ボーナス合算と BIG・REG の和の照合を足した。差が 1.5% を超える設定を「注意」として出す（終了コードは変えない。`--json` では `bonusSumMismatches`）
 ### iOS互換性
 
 - **破壊的変更: なし**。外した2機種で付けた記録は、記録の中の機種データの写しで表示・再開できる
