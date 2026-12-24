@@ -53,6 +53,7 @@ slot-analyzer-data の変更履歴。iOS SlotAnalyzer アプリとの互換性�
 
 - `config/merged-machines.json`: まとめて外した機種の表。`npm run check:base` は、この表にある機種だけ一覧から外すことを認める
 
+- `npm run audit` に、ボーナス合算と BIG・REG の和の照合を足した。差が 1.5% を超える設定を「注意」として出す（終了コードは変えない。`--json` では `bonusSumMismatches`）
 ### iOS互換性
 
 - **破壊的変更: なし**。外した2機種で付けた記録は、記録の中の機種データの写しで表示・再開できる

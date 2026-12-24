@@ -74,7 +74,7 @@ slot-analyzer-data/
 │   ├── provenance-draft.mjs    # メモから出典記録の下書きと機種ファイルに書く値を作る
 │   ├── generate-template.mjs   # 新機種テンプレート生成
 │   ├── sync-last-updated.mjs   # lastUpdated同期
-│   └── audit-freshness.mjs     # 鮮度チェック
+│   └── audit-freshness.mjs     # 鮮度チェック・ボーナス合算と内訳の照合（注意）
 ├── tests/
 │   └── validate.test.mjs       # テスト
 └── docs/
@@ -221,7 +221,7 @@ npm run validate:schema   # スキーマチェックのみ
 npm run validate:index    # index整合性チェックのみ
 npm test                  # テスト実行（vitest）
 npm run check:base        # main と比べる（アプリが作るID・採否ルール）（先に git fetch origin し、作業ブランチに origin/main を取り込む。取り込まないと、main に後から入った機種や記録を消したと報告する）
-npm run audit             # lastUpdated の鮮度チェック
+npm run audit             # lastUpdated の鮮度チェック・ボーナス合算と内訳の照合（注意）
 ```
 
 ### コード品質

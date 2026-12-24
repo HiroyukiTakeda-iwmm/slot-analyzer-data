@@ -2,6 +2,7 @@
 
 /**
  * 機種データ鮮度監査スクリプト
+ * 全機種のレポートと --json では、ボーナス合算と内訳の食い違いも「注意」として出す（終了コードは変えない）
  *
  * Usage:
  *   node scripts/audit-freshness.mjs              # 全機種の鮮度レポート
@@ -12,6 +13,7 @@
 import { readFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { findBonusSumMismatches } from './lib/bonus-sum.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -47,12 +49,28 @@ function classifyFreshness(days) {
   return 'very_stale'; // 非常に古い
 }
 
+const denominator = (probability) => `1/${(1 / probability).toFixed(1)}`;
+
+function printBonusSumMismatches(mismatches) {
+  console.log(`\n--- 注意: 合算と内訳が合わない (${mismatches.length}件) ---\n`);
+  for (const { id, name, setting, total, sum, difference } of mismatches) {
+    const percent = `${difference > 0 ? '+' : ''}${(difference * 100).toFixed(1)}%`;
+    console.log(
+      `  ${id} ${name} 設定${setting}: 合算 ${denominator(total)}、BIG+REG ${denominator(sum)}（差 ${percent}）`
+    );
+  }
+  if (mismatches.length > 0) {
+    console.log('\n  BIG・REG のほかのボーナスを含む合算でも出る。出典と見比べてから直す。');
+  }
+}
+
 function main() {
   const params = parseArgs();
   const indexData = JSON.parse(readFileSync(INDEX_PATH, 'utf-8'));
   const today = new Date().toISOString().split('T')[0];
 
   const results = [];
+  const bonusSumMismatches = [];
 
   for (const entry of indexData.machines) {
     const filePath = resolve(MACHINES_DIR, entry.file);
@@ -69,6 +87,10 @@ function main() {
         category: 'unknown',
       });
       continue;
+    }
+
+    for (const mismatch of findBonusSumMismatches(machineData)) {
+      bonusSumMismatches.push({ id: entry.id, ...mismatch });
     }
 
     const lastUpdated = machineData.lastUpdated || null;
@@ -124,6 +146,7 @@ function main() {
             unknown: categories.unknown.length,
           },
           machines: results,
+          bonusSumMismatches,
         },
         null,
         2
@@ -163,6 +186,7 @@ function main() {
     console.log('\n全機種が最新状態です。');
   }
 
+  printBonusSumMismatches(bonusSumMismatches);
   console.log('');
 }
 
